@@ -1,0 +1,16 @@
+# data & outputs
+data/
+logs/
+metadata_reports/
+metadata_reports_year/
+spark-data/
+trades/
+
+# secrets
+.env
+*credentials*
+
+# IDE / python noise
+.idea/
+__pycache__/
+*.pyc
