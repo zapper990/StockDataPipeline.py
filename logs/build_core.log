@@ -1,0 +1,382 @@
+[2025-12-16 18:16:42] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-16 18:16:44] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-16 18:16:46] [Bootstrap] Russell 2019-2020: Downloading 2019-07-01 to 2020-06-30...
+[2025-12-16 18:17:04] [Bootstrap] Russell 2019-2020: Writing to S3...
+[2025-12-16 18:36:09] [Bootstrap] Russell 2019-2020: Done.
+[2025-12-16 18:36:09] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-16 18:36:33] [Bootstrap] Russell 2020-2021: Downloading 2020-07-01 to 2021-06-30...
+[2025-12-16 18:36:45] [Bootstrap] Russell 2020-2021: Writing to S3...
+[2025-12-16 19:16:42] [Bootstrap] Russell 2020-2021: Done.
+[2025-12-16 19:16:42] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-16 19:17:14] [Bootstrap] Russell 2021-2022: Downloading 2021-07-01 to 2022-06-30...
+[2025-12-16 19:17:25] [Bootstrap] Russell 2021-2022: Writing to S3...
+[2025-12-16 19:58:27] [Bootstrap] Russell 2021-2022: Done.
+[2025-12-16 19:58:27] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-16 19:59:06] [Bootstrap] Russell 2022-2023: Downloading 2022-07-01 to 2023-06-30...
+[2025-12-16 19:59:16] [Bootstrap] Russell 2022-2023: Writing to S3...
+[2025-12-16 20:40:29] [Bootstrap] Russell 2022-2023: Done.
+[2025-12-16 20:40:29] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-16 20:41:19] [Bootstrap] Russell 2023-2024: Downloading 2023-07-01 to 2024-06-30...
+[2025-12-16 20:41:32] [Bootstrap] Russell 2023-2024: Writing to S3...
+[2025-12-16 21:27:31] [Bootstrap] Russell 2023-2024: Done.
+[2025-12-16 21:27:31] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-16 21:28:32] [Bootstrap] Russell 2024-2025: Downloading 2024-07-01 to 2025-06-30...
+[2025-12-16 21:28:41] [Bootstrap] Russell 2024-2025: Writing to S3...
+[2025-12-16 22:15:46] [Bootstrap] Russell 2024-2025: Done.
+[2025-12-16 22:15:46] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-16 22:16:55] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-16 22:16:55] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-16 22:16:55] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-16 22:16:55] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-16 22:16:55] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-16 22:16:57] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-16 22:16:58] [Update] No existing trades table found. Ignoring open trades criteria.
+[2025-12-16 22:16:58] [Update] Total unique symbols to monitor: 1012
+[2025-12-16 22:23:08] [Update] Updating 867 active symbols...
+[2025-12-16 22:23:08] [Update] Downloading gap: 2022-06-30 -> 2025-12-16
+[2025-12-16 22:23:37] [Update] Appending 753157 new rows to S3...
+[2025-12-16 23:54:50] [Update] Smart catch-up complete.
+[2025-12-17 18:07:50] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 18:07:52] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-17 18:07:55] [Bootstrap] Russell 2019-2020: Downloading 2019-07-01 to 2020-06-30...
+[2025-12-17 18:08:18] [Bootstrap] Russell 2019-2020: Writing to S3...
+[2025-12-17 18:29:07] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 18:29:09] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+[2025-12-17 18:29:11] [Bootstrap] Russell 2019-2020: Downloading 2019-07-01 to 2020-06-30...
+[2025-12-17 18:29:16] [Bootstrap] Russell 2019-2020: Writing to S3...
+[2025-12-17 18:29:40] [Bootstrap] Russell 2019-2020: Done.
+[2025-12-17 18:29:40] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+[2025-12-17 18:29:47] [Bootstrap] Russell 2020-2021: Downloading 2020-07-01 to 2021-06-30...
+[2025-12-17 18:29:48] [Bootstrap] Russell 2020-2021: Writing to S3...
+[2025-12-17 18:30:19] [Bootstrap] Russell 2020-2021: Done.
+[2025-12-17 18:30:19] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+[2025-12-17 18:30:25] [Bootstrap] Russell 2021-2022: Downloading 2021-07-01 to 2022-06-30...
+[2025-12-17 18:30:26] [Bootstrap] Russell 2021-2022: Writing to S3...
+[2025-12-17 18:30:57] [Bootstrap] Russell 2021-2022: Done.
+[2025-12-17 18:30:57] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+[2025-12-17 18:31:04] [Bootstrap] Russell 2022-2023: Downloading 2022-07-01 to 2023-06-30...
+[2025-12-17 18:31:04] [Bootstrap] Russell 2022-2023: Writing to S3...
+[2025-12-17 18:31:33] [Bootstrap] Russell 2022-2023: Done.
+[2025-12-17 18:31:33] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+[2025-12-17 18:31:42] [Bootstrap] Russell 2023-2024: Downloading 2023-07-01 to 2024-06-30...
+[2025-12-17 18:31:43] [Bootstrap] Russell 2023-2024: Writing to S3...
+[2025-12-17 18:32:14] [Bootstrap] Russell 2023-2024: Done.
+[2025-12-17 18:32:14] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+[2025-12-17 18:32:24] [Bootstrap] Russell 2024-2025: Downloading 2024-07-01 to 2025-06-30...
+[2025-12-17 18:32:24] [Bootstrap] Russell 2024-2025: Writing to S3...
+[2025-12-17 18:32:57] [Bootstrap] Russell 2024-2025: Done.
+[2025-12-17 18:32:57] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+[2025-12-17 18:33:06] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-17 18:33:06] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-17 18:33:06] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-17 18:33:06] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-17 18:33:07] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 18:33:09] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+[2025-12-17 18:33:09] [Update] No existing trades table found. Ignoring open trades criteria.
+[2025-12-17 18:33:09] [Update] Total unique symbols to monitor: 5
+[2025-12-17 18:33:20] [Update] Updating 3 active symbols...
+[2025-12-17 18:33:20] [Update] Downloading gap: 2025-06-28 -> 2025-12-16
+[2025-12-17 18:33:22] [Update] Appending 354 new rows to S3...
+[2025-12-17 18:33:34] [Update] Smart catch-up complete.
+[2025-12-17 18:49:38] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 18:49:40] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-17 18:51:26] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-17 18:51:26] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-17 18:51:26] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-17 18:53:06] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-17 18:53:06] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-17 18:53:06] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-17 18:54:46] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-17 18:54:46] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-17 18:54:46] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-17 18:56:25] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-17 18:56:25] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-17 18:56:25] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-17 18:58:05] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-17 18:58:05] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-17 18:58:05] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-17 18:59:42] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-17 18:59:42] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-17 18:59:42] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-17 19:01:21] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-17 19:01:21] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-17 19:01:21] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-17 19:01:21] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-17 19:01:21] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 19:01:23] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-17 19:01:23] [Update] No existing trades table found. Ignoring open trades criteria.
+[2025-12-17 19:01:23] [Update] Total unique symbols to monitor: 1012
+[2025-12-17 19:12:15] [Update] Updating 867 active symbols...
+[2025-12-17 19:12:16] [Update] Downloading gap: 2025-08-26 -> 2025-12-16
+[2025-12-17 19:12:32] [Update] Appending 67477 new rows to S3...
+[2025-12-17 19:49:05] [Update] Smart catch-up complete.
+[2025-12-17 20:09:48] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 20:09:50] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-17 20:11:22] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-17 20:11:22] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-17 20:11:22] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-17 20:12:47] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-17 20:12:47] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-17 20:12:47] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-17 20:14:14] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-17 20:14:14] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-17 20:14:14] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-17 20:15:41] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-17 20:15:41] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-17 20:15:41] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-17 20:17:06] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-17 20:17:06] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-17 20:17:06] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-17 20:18:33] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-17 20:18:33] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-17 20:18:33] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-17 20:19:56] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-17 20:19:56] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-17 20:19:56] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-17 20:19:56] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-17 20:19:56] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-17 20:19:58] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-17 20:19:58] [Update] No existing trades table found. Ignoring open trades criteria.
+[2025-12-17 20:19:58] [Update] Total unique symbols to monitor: 1012
+[2025-12-17 20:30:47] [Update] Updating 867 active symbols...
+[2025-12-17 20:30:47] [Update] Downloading gap: 2025-08-26 -> 2025-12-16
+[2025-12-17 20:30:59] [Update] Appending 67477 new rows to S3...
+[2025-12-17 21:05:37] [Update] Smart catch-up complete.
+[2025-12-18 15:39:52] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 15:39:54] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+[2025-12-18 15:40:07] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-18 15:40:07] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-18 15:40:07] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+[2025-12-18 15:40:14] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-18 15:40:14] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-18 15:40:14] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+[2025-12-18 15:40:20] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-18 15:40:20] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-18 15:40:20] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+[2025-12-18 15:40:27] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-18 15:40:27] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-18 15:40:27] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+[2025-12-18 15:40:33] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-18 15:40:33] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-18 15:40:33] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+[2025-12-18 15:40:38] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-18 15:40:38] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-18 15:40:38] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+[2025-12-18 15:40:43] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-18 15:40:43] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-18 15:40:43] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-18 15:40:43] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-18 15:40:43] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 15:40:45] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+[2025-12-18 15:40:49] [Update] No open trades found.
+[2025-12-18 15:40:49] [Update] Total unique symbols to monitor: 5
+[2025-12-18 15:40:49] [Update] Checking status via Metadata Manager...
+[2025-12-18 15:41:10] [Update] Loaded status for 6 symbols from Metadata.
+[2025-12-18 15:41:10] [Update] Updating 3 active symbols...
+[2025-12-18 15:41:10] [Update] Downloading gap: 2025-12-16 -> 2025-12-17
+[2025-12-18 15:41:13] [Update] Appending 3 new rows to S3...
+[2025-12-18 15:41:20] [Update] Smart catch-up complete.
+[2025-12-18 16:05:31] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:05:33] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+[2025-12-18 16:05:46] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-18 16:05:46] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-18 16:05:46] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+[2025-12-18 16:05:51] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-18 16:05:51] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-18 16:05:51] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+[2025-12-18 16:05:57] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-18 16:05:57] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-18 16:05:57] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+[2025-12-18 16:06:02] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-18 16:06:02] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-18 16:06:02] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+[2025-12-18 16:06:08] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-18 16:06:08] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-18 16:06:08] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+[2025-12-18 16:06:15] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-18 16:06:15] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-18 16:06:15] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+[2025-12-18 16:06:20] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-18 16:06:20] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-18 16:06:20] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-18 16:06:20] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-18 16:06:20] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:06:22] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+[2025-12-18 16:06:27] [Update] No open trades found.
+[2025-12-18 16:06:27] [Update] Total unique symbols to monitor: 5
+[2025-12-18 16:06:27] [Update] Checking status via Metadata Manager...
+[2025-12-18 16:06:27] [Update] Metadata load failed ('MetadataManager' object has no attribute 'load_inventory'). Falling back to Scan.
+[2025-12-18 16:06:27] [Update] Scanning full S3 historic data (Slow)...
+[2025-12-18 16:06:33] [Update] Updating 3 active symbols...
+[2025-12-18 16:06:33] [Update] Downloading gap: 2025-12-17 -> 2025-12-17
+[2025-12-18 16:06:33] [Update] Alpaca returned no data for this range.
+[2025-12-18 16:16:20] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:16:22] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+[2025-12-18 16:16:33] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-18 16:16:33] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-18 16:16:33] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+[2025-12-18 16:16:39] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-18 16:16:39] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-18 16:16:39] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+[2025-12-18 16:16:44] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-18 16:16:44] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-18 16:16:44] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+[2025-12-18 16:16:49] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-18 16:16:49] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-18 16:16:49] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+[2025-12-18 16:16:56] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-18 16:16:56] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-18 16:16:56] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+[2025-12-18 16:17:01] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-18 16:17:01] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-18 16:17:01] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+[2025-12-18 16:17:05] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-18 16:17:05] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-18 16:17:05] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-18 16:17:05] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-18 16:17:05] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:17:07] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+[2025-12-18 16:17:11] [Update] No open trades found.
+[2025-12-18 16:17:11] [Update] Total unique symbols to monitor: 5
+[2025-12-18 16:17:11] [Update] Checking status via Metadata Manager...
+[2025-12-18 16:17:11] [Update] Metadata load failed ('MetadataManager' object has no attribute 'load_inventory'). Falling back to Scan.
+[2025-12-18 16:17:11] [Update] Scanning full S3 historic data (Slow)...
+[2025-12-18 16:17:16] [Update] Updating 3 active symbols...
+[2025-12-18 16:17:17] [Update] Downloading gap: 2025-12-17 -> 2025-12-17
+[2025-12-18 16:17:17] [Update] Alpaca returned no data for this range.
+[2025-12-18 16:25:49] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:25:51] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-18 16:26:35] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-18 16:26:35] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-18 16:26:35] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-18 16:27:15] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-18 16:27:15] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-18 16:27:15] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-18 16:27:57] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-18 16:27:57] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-18 16:27:57] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-18 16:28:46] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-18 16:28:46] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-18 16:28:46] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-18 16:29:31] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-18 16:29:31] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-18 16:29:31] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-18 16:30:23] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-18 16:30:23] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-18 16:30:23] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-18 16:31:11] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-18 16:31:11] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-18 16:31:11] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-18 16:31:12] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-18 16:31:12] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-18 16:31:14] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-18 16:31:14] [Update] No existing trades table found. Ignoring open trades criteria.
+[2025-12-18 16:31:14] [Update] Total unique symbols to monitor: 1012
+[2025-12-18 16:31:14] [Update] Checking status via Metadata Manager...
+[2025-12-18 16:31:14] [Update] Metadata load failed ('MetadataManager' object has no attribute 'load_inventory'). Falling back to Scan.
+[2025-12-18 16:31:14] [Update] Scanning full S3 historic data (Slow)...
+[2025-12-18 16:37:00] [Update] Updating 867 active symbols...
+[2025-12-18 16:37:01] [Update] Downloading gap: 2025-08-26 -> 2025-12-17
+[2025-12-18 16:37:15] [Update] Appending 68338 new rows to S3...
+[2025-12-18 16:57:18] [Update] Smart catch-up complete.
+[2025-12-19 17:07:16] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-19 17:07:18] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-19 17:09:35] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-19 17:09:35] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-19 17:09:35] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-19 17:11:37] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-19 17:11:37] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-19 17:11:37] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-19 17:13:38] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-19 17:13:38] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-19 17:13:38] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-19 17:15:39] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-19 17:15:39] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-19 17:15:39] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-19 17:17:52] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-19 17:17:52] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-19 17:17:52] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-19 17:19:53] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-19 17:19:53] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-19 17:19:53] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-19 17:22:20] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-19 17:22:20] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-19 17:22:20] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-19 17:22:20] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-19 17:22:20] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-19 17:22:22] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-19 17:22:30] [Update] Found 3 symbols with OPEN trades.
+[2025-12-19 17:22:30] [Update] Total unique symbols to monitor: 1012
+[2025-12-19 17:22:30] [Update] Checking status via Metadata Manager...
+[2025-12-19 17:22:30] [Update] Metadata load failed (Manifest file not found or unreadable.). Falling back to Scan.
+[2025-12-19 17:22:30] [Update] Scanning full S3 historic data (Slow)...
+[2025-12-19 17:38:15] [Update] Updating 867 active symbols...
+[2025-12-19 17:38:16] [Update] Downloading gap: 2025-08-26 -> 2025-12-18
+[2025-12-19 17:38:31] [Update] Appending 69199 new rows to S3...
+[2025-12-19 18:14:50] [Update] Smart catch-up complete.
+[2025-12-19 23:30:41] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-19 23:30:43] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-19 23:32:40] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-19 23:32:40] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-19 23:32:40] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-19 23:34:34] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-19 23:34:34] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-19 23:34:34] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-19 23:36:26] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-19 23:36:26] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-19 23:36:26] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-19 23:38:23] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-19 23:38:23] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-19 23:38:23] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-19 23:40:16] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-19 23:40:16] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-19 23:40:16] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-19 23:42:08] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-19 23:42:08] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-19 23:42:08] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-19 23:43:56] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-19 23:43:56] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-19 23:43:56] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-19 23:43:56] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-19 23:43:56] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-19 23:43:58] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-19 23:44:07] [Update] Found 3 symbols with OPEN trades.
+[2025-12-19 23:44:07] [Update] Total unique symbols to monitor: 1012
+[2025-12-19 23:44:07] [Update] Checking status via Metadata Manager...
+[2025-12-19 23:44:08] [Update] Loaded status for 1027 symbols from Metadata.
+[2025-12-19 23:44:08] [Update] Updating 867 active symbols...
+[2025-12-19 23:44:09] [Update] Downloading gap: 2025-08-26 -> 2025-12-19
+[2025-12-19 23:44:26] [Update] Appending 70060 new rows to S3...
+[2025-12-20 00:20:27] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-20 00:20:30] [build_core] ===== Russell 2019-2020 (1/7) | 773 tickers =====
+[2025-12-20 00:22:30] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+[2025-12-20 00:22:30] [Bootstrap] Russell 2019-2020: already present → skipping.
+[2025-12-20 00:22:30] [build_core] ===== Russell 2020-2021 (2/7) | 782 tickers =====
+[2025-12-20 00:24:25] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+[2025-12-20 00:24:25] [Bootstrap] Russell 2020-2021: already present → skipping.
+[2025-12-20 00:24:25] [build_core] ===== Russell 2021-2022 (3/7) | 788 tickers =====
+[2025-12-20 00:26:17] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+[2025-12-20 00:26:17] [Bootstrap] Russell 2021-2022: already present → skipping.
+[2025-12-20 00:26:17] [build_core] ===== Russell 2022-2023 (4/7) | 913 tickers =====
+[2025-12-20 00:28:07] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+[2025-12-20 00:28:07] [Bootstrap] Russell 2022-2023: already present → skipping.
+[2025-12-20 00:28:07] [build_core] ===== Russell 2023-2024 (5/7) | 936 tickers =====
+[2025-12-20 00:30:00] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+[2025-12-20 00:30:00] [Bootstrap] Russell 2023-2024: already present → skipping.
+[2025-12-20 00:30:00] [build_core] ===== Russell 2024-2025 (6/7) | 937 tickers =====
+[2025-12-20 00:31:52] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+[2025-12-20 00:31:52] [Bootstrap] Russell 2024-2025: already present → skipping.
+[2025-12-20 00:31:52] [build_core] ===== Russell 2025-2026 (7/7) | 1012 tickers =====
+[2025-12-20 00:33:43] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+[2025-12-20 00:33:43] [Bootstrap] Russell 2025-2026: already present → skipping.
+[2025-12-20 00:33:43] All Russell bulk years ensured. Running smart incremental catch-up...
+[2025-12-20 00:33:43] [Update] Starting Smart Update (Current Russell + Open Trades)...
+[2025-12-20 00:33:43] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+[2025-12-20 00:33:45] [Update] Current Russell Year defined as: 2025-2026 (1012 tickers)
+[2025-12-20 00:33:52] [Update] Found 3 symbols with OPEN trades.
+[2025-12-20 00:33:52] [Update] Total unique symbols to monitor: 1012
+[2025-12-20 00:33:52] [Update] Checking status via Metadata Manager...
+[2025-12-20 00:33:54] [Update] Loaded status for 1027 symbols from Metadata.
+[2025-12-20 00:33:54] [Update] Updating 867 active symbols...
+[2025-12-20 00:33:54] [Update] Downloading gap: 2025-08-26 -> 2025-12-20
+[2025-12-20 00:34:22] [Update] Appending 70921 new rows to S3...

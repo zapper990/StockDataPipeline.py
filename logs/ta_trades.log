@@ -1,0 +1,2034 @@
+[2025-12-16 23:54:50] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Optimized by Symbol)...
+[2025-12-17 00:01:48] [TA/Trades] [TA] Found 1027 symbols to process.
+[2025-12-17 00:02:45] [TA/Trades] [TA] A: Calculated & Written in 56.7s
+[2025-12-17 00:03:41] [TA/Trades] [TA] AA: Calculated & Written in 55.6s
+[2025-12-17 00:04:35] [TA/Trades] [TA] AAL: Calculated & Written in 53.9s
+[2025-12-17 00:05:27] [TA/Trades] [TA] AAP: Calculated & Written in 53.0s
+[2025-12-17 00:06:21] [TA/Trades] [TA] AAPL: Calculated & Written in 53.5s
+[2025-12-17 00:07:17] [TA/Trades] [TA] ABBV: Calculated & Written in 55.6s
+[2025-12-17 00:08:05] [TA/Trades] [TA] ABNB: Calculated & Written in 48.0s
+[2025-12-17 00:08:59] [TA/Trades] [TA] ABT: Calculated & Written in 54.2s
+[2025-12-17 00:09:52] [TA/Trades] [TA] ACGL: Calculated & Written in 53.1s
+[2025-12-17 00:10:48] [TA/Trades] [TA] ACHC: Calculated & Written in 55.5s
+[2025-12-17 00:11:37] [TA/Trades] [TA] ACI: Calculated & Written in 48.9s
+[2025-12-17 00:12:30] [TA/Trades] [TA] ACM: Calculated & Written in 53.2s
+[2025-12-17 00:13:24] [TA/Trades] [TA] ACN: Calculated & Written in 53.8s
+[2025-12-17 00:14:18] [TA/Trades] [TA] ADBE: Calculated & Written in 54.4s
+[2025-12-17 00:15:13] [TA/Trades] [TA] ADI: Calculated & Written in 55.5s
+[2025-12-17 00:16:06] [TA/Trades] [TA] ADM: Calculated & Written in 52.7s
+[2025-12-17 00:16:54] [TA/Trades] [TA] ADNT: Calculated & Written in 48.0s
+[2025-12-17 00:17:49] [TA/Trades] [TA] ADP: Calculated & Written in 54.7s
+[2025-12-17 00:18:34] [TA/Trades] [TA] ADPT: Calculated & Written in 44.9s
+[2025-12-17 00:19:28] [TA/Trades] [TA] ADSK: Calculated & Written in 53.9s
+[2025-12-17 00:20:22] [TA/Trades] [TA] ADT: Calculated & Written in 54.1s
+[2025-12-17 00:21:14] [TA/Trades] [TA] AEE: Calculated & Written in 52.1s
+[2025-12-17 00:22:08] [TA/Trades] [TA] AEP: Calculated & Written in 53.9s
+[2025-12-17 00:23:02] [TA/Trades] [TA] AES: Calculated & Written in 53.9s
+[2025-12-17 00:23:55] [TA/Trades] [TA] AFG: Calculated & Written in 53.3s
+[2025-12-17 00:24:49] [TA/Trades] [TA] AFL: Calculated & Written in 54.0s
+[2025-12-17 00:25:38] [TA/Trades] [TA] AFRM: Calculated & Written in 48.6s
+[2025-12-17 00:26:31] [TA/Trades] [TA] AGCO: Calculated & Written in 53.9s
+[2025-12-17 00:27:18] [TA/Trades] [TA] AGIO: Calculated & Written in 46.5s
+[2025-12-17 00:28:05] [TA/Trades] [TA] AGL: Calculated & Written in 46.6s
+[2025-12-17 00:28:57] [TA/Trades] [TA] AGNC: Calculated & Written in 52.1s
+[2025-12-17 00:29:50] [TA/Trades] [TA] AGO: Calculated & Written in 53.4s
+[2025-12-17 00:30:35] [TA/Trades] [TA] AI: Calculated & Written in 45.1s
+[2025-12-17 00:31:31] [TA/Trades] [TA] AIG: Calculated & Written in 55.8s
+[2025-12-17 00:32:20] [TA/Trades] [TA] AIV: Calculated & Written in 48.9s
+[2025-12-17 00:33:15] [TA/Trades] [TA] AIZ: Calculated & Written in 55.2s
+[2025-12-17 00:34:10] [TA/Trades] [TA] AJG: Calculated & Written in 55.2s
+[2025-12-17 18:33:34] [TA/Trades] [TA] Starting ensure_ta_up_to_date...
+[2025-12-17 18:33:44] [TA/Trades] [TA] Found 6 symbols to process.
+[2025-12-17 18:34:22] [TA/Trades] [TA] ABBV: Calculated & Written in 38.0s
+[2025-12-17 18:34:53] [TA/Trades] [TA] ABT: Calculated & Written in 31.0s
+[2025-12-17 18:35:20] [TA/Trades] [TA] ACHC: Calculated & Written in 26.7s
+[2025-12-17 18:35:53] [TA/Trades] [TA] MMM: Calculated & Written in 33.2s
+[2025-12-17 18:36:26] [TA/Trades] [TA] TSLA: Calculated & Written in 33.1s
+[2025-12-17 18:36:51] [TA/Trades] [TA] TXG: Calculated & Written in 25.4s
+[2025-12-17 18:36:51] [TA/Trades] [TA] Update Complete.
+[2025-12-17 18:36:51] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-17 18:37:08] [TA/Trades] [MarketStats] Stats calculated & saved in 16.2s.
+[2025-12-17 18:37:08] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-17 18:37:17] [TA/Trades] [Trades] Found 6 symbols to process.
+[2025-12-17 18:37:59] [TA/Trades] [Trades] ABBV: Updated in 42.7s.
+[2025-12-17 18:38:41] [TA/Trades] [Trades] ABT: Updated in 42.2s.
+[2025-12-17 18:39:11] [TA/Trades] [Trades] ACHC: Updated in 29.3s.
+[2025-12-17 18:39:48] [TA/Trades] [Trades] MMM: Updated in 36.6s.
+[2025-12-17 18:40:30] [TA/Trades] [Trades] TSLA: Updated in 42.5s.
+[2025-12-17 18:40:58] [TA/Trades] [Trades] TXG: Updated in 28.1s.
+[2025-12-17 18:40:58] [TA/Trades] [Trades] Update Complete.
+[2025-12-17 19:49:05] [TA/Trades] [TA] Starting ensure_ta_up_to_date...
+[2025-12-17 19:58:05] [TA/Trades] [TA] Found 1027 symbols to process.
+[2025-12-17 19:59:17] [TA/Trades] [TA] A: Calculated & Written in 72.1s
+[2025-12-17 20:00:26] [TA/Trades] [TA] AA: Calculated & Written in 68.6s
+[2025-12-17 20:01:36] [TA/Trades] [TA] AAL: Calculated & Written in 70.5s
+[2025-12-17 20:02:47] [TA/Trades] [TA] AAP: Calculated & Written in 70.6s
+[2025-12-17 20:03:58] [TA/Trades] [TA] AAPL: Calculated & Written in 71.5s
+[2025-12-17 21:05:37] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-17 21:15:08] [TA/Trades] [TA] Found 1027 symbols to process.
+[2025-12-17 21:15:08] [TA/Trades] [TA] Processing 21 batches...
+[2025-12-17 21:15:08] [TA/Trades] [TA] Starting Batch 1/21 (50 symbols)...
+[2025-12-17 21:28:47] [TA/Trades] [TA] Batch Finished: 819.2s (16.38s per symbol)
+[2025-12-17 21:28:47] [TA/Trades] [TA] Starting Batch 2/21 (50 symbols)...
+[2025-12-17 21:41:22] [TA/Trades] [TA] Batch Finished: 754.5s (15.09s per symbol)
+[2025-12-17 21:41:22] [TA/Trades] [TA] Starting Batch 3/21 (50 symbols)...
+[2025-12-17 21:54:21] [TA/Trades] [TA] Batch Finished: 779.8s (15.60s per symbol)
+[2025-12-17 21:54:21] [TA/Trades] [TA] Starting Batch 4/21 (50 symbols)...
+[2025-12-17 22:07:28] [TA/Trades] [TA] Batch Finished: 786.2s (15.72s per symbol)
+[2025-12-17 22:07:28] [TA/Trades] [TA] Starting Batch 5/21 (50 symbols)...
+[2025-12-17 22:19:58] [TA/Trades] [TA] Batch Finished: 750.5s (15.01s per symbol)
+[2025-12-17 22:19:58] [TA/Trades] [TA] Starting Batch 6/21 (50 symbols)...
+[2025-12-17 22:32:46] [TA/Trades] [TA] Batch Finished: 767.5s (15.35s per symbol)
+[2025-12-17 22:32:46] [TA/Trades] [TA] Starting Batch 7/21 (50 symbols)...
+[2025-12-17 22:45:42] [TA/Trades] [TA] Batch Finished: 776.7s (15.53s per symbol)
+[2025-12-17 22:45:42] [TA/Trades] [TA] Starting Batch 8/21 (50 symbols)...
+[2025-12-17 22:58:01] [TA/Trades] [TA] Batch Finished: 738.9s (14.78s per symbol)
+[2025-12-17 22:58:01] [TA/Trades] [TA] Starting Batch 9/21 (50 symbols)...
+[2025-12-17 23:14:06] [TA/Trades] [TA] Batch Finished: 964.9s (19.30s per symbol)
+[2025-12-17 23:14:06] [TA/Trades] [TA] Starting Batch 10/21 (50 symbols)...
+[2025-12-17 23:27:55] [TA/Trades] [TA] Batch Finished: 828.7s (16.57s per symbol)
+[2025-12-17 23:27:55] [TA/Trades] [TA] Starting Batch 11/21 (50 symbols)...
+[2025-12-17 23:40:56] [TA/Trades] [TA] Batch Finished: 780.5s (15.61s per symbol)
+[2025-12-17 23:40:56] [TA/Trades] [TA] Starting Batch 12/21 (50 symbols)...
+[2025-12-17 23:53:54] [TA/Trades] [TA] Batch Finished: 778.3s (15.57s per symbol)
+[2025-12-17 23:53:54] [TA/Trades] [TA] Starting Batch 13/21 (50 symbols)...
+[2025-12-18 00:06:20] [TA/Trades] [TA] Batch Finished: 746.2s (14.92s per symbol)
+[2025-12-18 00:06:20] [TA/Trades] [TA] Starting Batch 14/21 (50 symbols)...
+[2025-12-18 00:18:45] [TA/Trades] [TA] Batch Finished: 744.7s (14.89s per symbol)
+[2025-12-18 00:18:45] [TA/Trades] [TA] Starting Batch 15/21 (50 symbols)...
+[2025-12-18 00:31:29] [TA/Trades] [TA] Batch Finished: 764.3s (15.29s per symbol)
+[2025-12-18 00:31:29] [TA/Trades] [TA] Starting Batch 16/21 (50 symbols)...
+[2025-12-18 00:43:47] [TA/Trades] [TA] Batch Finished: 738.2s (14.76s per symbol)
+[2025-12-18 00:43:47] [TA/Trades] [TA] Starting Batch 17/21 (50 symbols)...
+[2025-12-18 00:55:28] [TA/Trades] [TA] Batch Finished: 700.8s (14.02s per symbol)
+[2025-12-18 00:55:28] [TA/Trades] [TA] Starting Batch 18/21 (50 symbols)...
+[2025-12-18 01:08:09] [TA/Trades] [TA] Batch Finished: 760.8s (15.22s per symbol)
+[2025-12-18 01:08:09] [TA/Trades] [TA] Starting Batch 19/21 (50 symbols)...
+[2025-12-18 01:21:04] [TA/Trades] [TA] Batch Finished: 774.7s (15.49s per symbol)
+[2025-12-18 01:21:04] [TA/Trades] [TA] Starting Batch 20/21 (50 symbols)...
+[2025-12-18 01:34:33] [TA/Trades] [TA] Batch Finished: 809.6s (16.19s per symbol)
+[2025-12-18 01:34:33] [TA/Trades] [TA] Starting Batch 21/21 (27 symbols)...
+[2025-12-18 01:43:00] [TA/Trades] [TA] Batch Finished: 506.9s (18.77s per symbol)
+[2025-12-18 01:43:00] [TA/Trades] [TA] Update Complete.
+[2025-12-18 01:43:00] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-18 01:43:58] [TA/Trades] [MarketStats] CRITICAL ERROR: An error occurred while calling o2723.parquet
+[2025-12-18 01:43:58] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-18 15:41:20] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-18 15:41:25] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-18 15:41:26] [TA/Trades] [TA] Fast Load Success. Found 6 symbols in cache.
+[2025-12-18 15:41:26] [TA/Trades] [TA] Found 6 historic symbols.
+[2025-12-18 15:41:26] [TA/Trades] [TA] Processing 1 batches...
+[2025-12-18 15:41:26] [TA/Trades] [TA] Starting Batch 1/1 (6 symbols)...
+[2025-12-18 15:41:26] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 15:41:48] [TA/Trades] [TA] Batch Finished: 21.8s
+[2025-12-18 15:41:48] [TA/Trades] [TA] Update Complete.
+[2025-12-18 15:41:48] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-18 15:41:49] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-15 05:00:00. Running INCREMENTAL update.
+[2025-12-18 15:42:05] [TA/Trades] [MarketStats] Update finished in 17.0s (Mode: append).
+[2025-12-18 15:42:05] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-18 15:42:11] [TA/Trades] [Trades] Found 6 symbols to process.
+[2025-12-18 15:42:36] [TA/Trades] [Trades] ABBV: Updated in 24.7s.
+[2025-12-18 15:42:56] [TA/Trades] [Trades] ABT: Updated in 20.3s.
+[2025-12-18 15:43:11] [TA/Trades] [Trades] ACHC: Updated in 15.0s.
+[2025-12-18 15:43:30] [TA/Trades] [Trades] MMM: Updated in 18.2s.
+[2025-12-18 15:43:51] [TA/Trades] [Trades] TSLA: Updated in 21.0s.
+[2025-12-18 15:44:04] [TA/Trades] [Trades] TXG: Updated in 13.7s.
+[2025-12-18 15:44:04] [TA/Trades] [Trades] Update Complete.
+[2025-12-18 16:06:33] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-18 16:06:38] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-18 16:06:39] [TA/Trades] [TA] Fast load failed or inventory empty ('MetadataManager' object has no attribute 'load_inventory'). Falling back to SLOW SCAN.
+[2025-12-18 16:06:39] [TA/Trades] [TA] Scanning S3 TA directory (Slow)...
+[2025-12-18 16:06:43] [TA/Trades] [TA] Found 6 historic symbols.
+[2025-12-18 16:06:43] [TA/Trades] [TA] Processing 1 batches...
+[2025-12-18 16:06:43] [TA/Trades] [TA] Starting Batch 1/1 (6 symbols)...
+[2025-12-18 16:06:43] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 16:06:56] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-18 16:06:56] [TA/Trades] [TA] Update Complete.
+[2025-12-18 16:06:56] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-18 16:06:57] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-16 05:00:00. Running INCREMENTAL update.
+[2025-12-18 16:07:07] [TA/Trades] [MarketStats] No new data found to process.
+[2025-12-18 16:07:07] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-18 16:07:12] [TA/Trades] [Trades] Found 6 symbols to process.
+[2025-12-18 16:07:38] [TA/Trades] [Trades] ABBV: Updated in 25.3s.
+[2025-12-18 16:08:01] [TA/Trades] [Trades] ABT: Updated in 23.7s.
+[2025-12-18 16:08:19] [TA/Trades] [Trades] ACHC: Updated in 17.4s.
+[2025-12-18 16:08:40] [TA/Trades] [Trades] MMM: Updated in 21.2s.
+[2025-12-18 16:09:05] [TA/Trades] [Trades] TSLA: Updated in 24.7s.
+[2025-12-18 16:09:21] [TA/Trades] [Trades] TXG: Updated in 16.1s.
+[2025-12-18 16:09:21] [TA/Trades] [Trades] Update Complete.
+[2025-12-18 16:17:17] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-18 16:17:21] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-18 16:17:21] [TA/Trades] [TA] Fast load failed or inventory empty ('MetadataManager' object has no attribute 'load_inventory'). Falling back to SLOW SCAN.
+[2025-12-18 16:17:21] [TA/Trades] [TA] Scanning S3 TA directory (Slow)...
+[2025-12-18 16:17:26] [TA/Trades] [TA] Found 6 historic symbols.
+[2025-12-18 16:17:26] [TA/Trades] [TA] Processing 1 batches...
+[2025-12-18 16:17:26] [TA/Trades] [TA] Starting Batch 1/1 (6 symbols)...
+[2025-12-18 16:17:26] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 16:17:37] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-18 16:17:37] [TA/Trades] [TA] Update Complete.
+[2025-12-18 16:17:37] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-18 16:17:38] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-16 05:00:00. Running INCREMENTAL update.
+[2025-12-18 16:17:46] [TA/Trades] [MarketStats] No new data found to process.
+[2025-12-18 16:17:46] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-18 16:17:51] [TA/Trades] [Trades] Found 6 symbols to process.
+[2025-12-18 16:18:15] [TA/Trades] [Trades] ABBV: Updated in 24.4s.
+[2025-12-18 16:18:36] [TA/Trades] [Trades] ABT: Updated in 21.0s.
+[2025-12-18 16:18:52] [TA/Trades] [Trades] ACHC: Updated in 15.5s.
+[2025-12-18 16:19:10] [TA/Trades] [Trades] MMM: Updated in 18.5s.
+[2025-12-18 16:19:31] [TA/Trades] [Trades] TSLA: Updated in 21.0s.
+[2025-12-18 16:19:45] [TA/Trades] [Trades] TXG: Updated in 13.6s.
+[2025-12-18 16:19:45] [TA/Trades] [Trades] Update Complete.
+[2025-12-18 16:57:18] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-18 17:02:02] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-18 17:02:02] [TA/Trades] [TA] Fast load failed or inventory empty ('MetadataManager' object has no attribute 'load_inventory'). Falling back to SLOW SCAN.
+[2025-12-18 17:02:02] [TA/Trades] [TA] Scanning S3 TA directory (Slow)...
+[2025-12-18 17:04:39] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-18 17:04:39] [TA/Trades] [TA] Processing 21 batches...
+[2025-12-18 17:04:39] [TA/Trades] [TA] Starting Batch 1/21 (50 symbols)...
+[2025-12-18 17:04:39] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:06:50] [TA/Trades] [TA] Batch Finished: 130.8s
+[2025-12-18 17:06:50] [TA/Trades] [TA] Starting Batch 2/21 (50 symbols)...
+[2025-12-18 17:06:50] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2020-05-25 (Warmup)
+[2025-12-18 17:08:46] [TA/Trades] [TA] Batch Finished: 115.8s
+[2025-12-18 17:08:46] [TA/Trades] [TA] Starting Batch 3/21 (50 symbols)...
+[2025-12-18 17:08:46] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-18 17:10:51] [TA/Trades] [TA] Batch Finished: 125.0s
+[2025-12-18 17:10:51] [TA/Trades] [TA] Starting Batch 4/21 (50 symbols)...
+[2025-12-18 17:10:51] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:13:01] [TA/Trades] [TA] Batch Finished: 130.2s
+[2025-12-18 17:13:01] [TA/Trades] [TA] Starting Batch 5/21 (50 symbols)...
+[2025-12-18 17:13:01] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:14:56] [TA/Trades] [TA] Batch Finished: 115.5s
+[2025-12-18 17:14:56] [TA/Trades] [TA] Starting Batch 6/21 (50 symbols)...
+[2025-12-18 17:14:56] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:17:02] [TA/Trades] [TA] Batch Finished: 125.8s
+[2025-12-18 17:17:02] [TA/Trades] [TA] Starting Batch 7/21 (50 symbols)...
+[2025-12-18 17:17:02] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:18:59] [TA/Trades] [TA] Batch Finished: 116.6s
+[2025-12-18 17:18:59] [TA/Trades] [TA] Starting Batch 8/21 (50 symbols)...
+[2025-12-18 17:18:59] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:21:01] [TA/Trades] [TA] Batch Finished: 122.1s
+[2025-12-18 17:21:01] [TA/Trades] [TA] Starting Batch 9/21 (50 symbols)...
+[2025-12-18 17:21:01] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:23:05] [TA/Trades] [TA] Batch Finished: 123.6s
+[2025-12-18 17:23:05] [TA/Trades] [TA] Starting Batch 10/21 (50 symbols)...
+[2025-12-18 17:23:05] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-18 17:25:11] [TA/Trades] [TA] Batch Finished: 126.2s
+[2025-12-18 17:25:11] [TA/Trades] [TA] Starting Batch 11/21 (50 symbols)...
+[2025-12-18 17:25:11] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:27:21] [TA/Trades] [TA] Batch Finished: 130.3s
+[2025-12-18 17:27:21] [TA/Trades] [TA] Starting Batch 12/21 (50 symbols)...
+[2025-12-18 17:27:21] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:29:16] [TA/Trades] [TA] Batch Finished: 114.5s
+[2025-12-18 17:29:16] [TA/Trades] [TA] Starting Batch 13/21 (50 symbols)...
+[2025-12-18 17:29:16] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:31:26] [TA/Trades] [TA] Batch Finished: 130.0s
+[2025-12-18 17:31:26] [TA/Trades] [TA] Starting Batch 14/21 (50 symbols)...
+[2025-12-18 17:31:26] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:33:31] [TA/Trades] [TA] Batch Finished: 125.4s
+[2025-12-18 17:33:31] [TA/Trades] [TA] Starting Batch 15/21 (50 symbols)...
+[2025-12-18 17:33:31] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:35:36] [TA/Trades] [TA] Batch Finished: 124.4s
+[2025-12-18 17:35:36] [TA/Trades] [TA] Starting Batch 16/21 (50 symbols)...
+[2025-12-18 17:35:36] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:37:29] [TA/Trades] [TA] Batch Finished: 113.3s
+[2025-12-18 17:37:29] [TA/Trades] [TA] Starting Batch 17/21 (50 symbols)...
+[2025-12-18 17:37:29] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:39:22] [TA/Trades] [TA] Batch Finished: 113.2s
+[2025-12-18 17:39:22] [TA/Trades] [TA] Starting Batch 18/21 (50 symbols)...
+[2025-12-18 17:39:22] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:41:28] [TA/Trades] [TA] Batch Finished: 125.9s
+[2025-12-18 17:41:28] [TA/Trades] [TA] Starting Batch 19/21 (50 symbols)...
+[2025-12-18 17:41:28] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-18 17:43:27] [TA/Trades] [TA] Batch Finished: 118.5s
+[2025-12-18 17:43:27] [TA/Trades] [TA] Starting Batch 20/21 (50 symbols)...
+[2025-12-18 17:43:27] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-18 17:45:29] [TA/Trades] [TA] Batch Finished: 122.5s
+[2025-12-18 17:45:29] [TA/Trades] [TA] Starting Batch 21/21 (27 symbols)...
+[2025-12-18 17:45:29] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-18 17:47:08] [TA/Trades] [TA] Batch Finished: 99.1s
+[2025-12-18 17:47:08] [TA/Trades] [TA] Update Complete.
+[2025-12-18 17:47:08] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-18 17:47:09] [TA/Trades] [MarketStats] No existing market stats found. Running FULL update.
+[2025-12-18 17:50:15] [TA/Trades] [MarketStats] Update finished in 186.1s (Mode: overwrite).
+[2025-12-18 17:50:15] [TA/Trades] [Trades] Starting ensure_trades_up_to_date...
+[2025-12-18 17:55:25] [TA/Trades] [Trades] Found 1027 symbols to process.
+[2025-12-18 17:56:27] [TA/Trades] [Trades] A: Updated in 62.5s.
+[2025-12-18 17:57:35] [TA/Trades] [Trades] AA: Updated in 67.4s.
+[2025-12-18 17:58:40] [TA/Trades] [Trades] AAL: Updated in 64.9s.
+[2025-12-18 17:59:37] [TA/Trades] [Trades] AAP: Updated in 57.6s.
+[2025-12-18 18:00:44] [TA/Trades] [Trades] AAPL: Updated in 66.6s.
+[2025-12-18 18:01:44] [TA/Trades] [Trades] ABBV: Updated in 59.9s.
+[2025-12-18 18:02:42] [TA/Trades] [Trades] ABNB: Updated in 57.8s.
+[2025-12-19 19:07:43] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-19 19:21:13] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-19 19:21:14] [TA/Trades] [TA] Fast Load Success. Found 1027 symbols in cache.
+[2025-12-19 19:21:14] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-19 19:21:14] [TA/Trades] [TA] Processing 21 batches...
+[2025-12-19 19:21:14] [TA/Trades] [TA] Starting Batch 1/21 (50 symbols)...
+[2025-12-19 19:21:14] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:26:02] [TA/Trades] [TA] Batch Finished: 287.7s
+[2025-12-19 19:26:02] [TA/Trades] [TA] Starting Batch 2/21 (50 symbols)...
+[2025-12-19 19:26:02] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2020-05-25 (Warmup)
+[2025-12-19 19:30:46] [TA/Trades] [TA] Batch Finished: 283.5s
+[2025-12-19 19:30:46] [TA/Trades] [TA] Starting Batch 3/21 (50 symbols)...
+[2025-12-19 19:30:46] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-19 19:35:33] [TA/Trades] [TA] Batch Finished: 287.5s
+[2025-12-19 19:35:33] [TA/Trades] [TA] Starting Batch 4/21 (50 symbols)...
+[2025-12-19 19:35:33] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:40:29] [TA/Trades] [TA] Batch Finished: 295.8s
+[2025-12-19 19:40:29] [TA/Trades] [TA] Starting Batch 5/21 (50 symbols)...
+[2025-12-19 19:40:29] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:45:13] [TA/Trades] [TA] Batch Finished: 283.9s
+[2025-12-19 19:45:13] [TA/Trades] [TA] Starting Batch 6/21 (50 symbols)...
+[2025-12-19 19:45:13] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:49:59] [TA/Trades] [TA] Batch Finished: 286.6s
+[2025-12-19 19:49:59] [TA/Trades] [TA] Starting Batch 7/21 (50 symbols)...
+[2025-12-19 19:49:59] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:54:58] [TA/Trades] [TA] Batch Finished: 298.8s
+[2025-12-19 19:54:58] [TA/Trades] [TA] Starting Batch 8/21 (50 symbols)...
+[2025-12-19 19:54:58] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 19:59:13] [TA/Trades] [TA] Batch Finished: 255.0s
+[2025-12-19 19:59:13] [TA/Trades] [TA] Starting Batch 9/21 (50 symbols)...
+[2025-12-19 19:59:13] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:03:53] [TA/Trades] [TA] Batch Finished: 279.8s
+[2025-12-19 20:03:53] [TA/Trades] [TA] Starting Batch 10/21 (50 symbols)...
+[2025-12-19 20:03:53] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-19 20:08:35] [TA/Trades] [TA] Batch Finished: 282.4s
+[2025-12-19 20:08:35] [TA/Trades] [TA] Starting Batch 11/21 (50 symbols)...
+[2025-12-19 20:08:35] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:13:27] [TA/Trades] [TA] Batch Finished: 291.8s
+[2025-12-19 20:13:27] [TA/Trades] [TA] Starting Batch 12/21 (50 symbols)...
+[2025-12-19 20:13:27] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:18:16] [TA/Trades] [TA] Batch Finished: 288.6s
+[2025-12-19 20:18:16] [TA/Trades] [TA] Starting Batch 13/21 (50 symbols)...
+[2025-12-19 20:18:16] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:23:06] [TA/Trades] [TA] Batch Finished: 290.4s
+[2025-12-19 20:23:06] [TA/Trades] [TA] Starting Batch 14/21 (50 symbols)...
+[2025-12-19 20:23:06] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:27:51] [TA/Trades] [TA] Batch Finished: 284.4s
+[2025-12-19 20:27:51] [TA/Trades] [TA] Starting Batch 15/21 (50 symbols)...
+[2025-12-19 20:27:51] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:33:38] [TA/Trades] [TA] Batch Finished: 346.8s
+[2025-12-19 20:33:38] [TA/Trades] [TA] Starting Batch 16/21 (50 symbols)...
+[2025-12-19 20:33:38] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:38:31] [TA/Trades] [TA] Batch Finished: 293.6s
+[2025-12-19 20:38:31] [TA/Trades] [TA] Starting Batch 17/21 (50 symbols)...
+[2025-12-19 20:38:31] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:42:28] [TA/Trades] [TA] Batch Finished: 237.3s
+[2025-12-19 20:42:28] [TA/Trades] [TA] Starting Batch 18/21 (50 symbols)...
+[2025-12-19 20:42:28] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:47:07] [TA/Trades] [TA] Batch Finished: 278.3s
+[2025-12-19 20:47:07] [TA/Trades] [TA] Starting Batch 19/21 (50 symbols)...
+[2025-12-19 20:47:07] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-19 20:51:48] [TA/Trades] [TA] Batch Finished: 280.9s
+[2025-12-19 20:51:48] [TA/Trades] [TA] Starting Batch 20/21 (50 symbols)...
+[2025-12-19 20:51:48] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-19 21:01:40] [TA/Trades] [TA] Batch Finished: 592.8s
+[2025-12-19 21:01:40] [TA/Trades] [TA] Starting Batch 21/21 (27 symbols)...
+[2025-12-19 21:01:40] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-19 21:11:39] [TA/Trades] [TA] Batch Finished: 598.4s
+[2025-12-19 21:11:39] [TA/Trades] [TA] Update Complete.
+[2025-12-19 22:06:39] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-19 22:06:44] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-16 05:00:00. Running INCREMENTAL update.
+[2025-12-19 22:35:57] [TA/Trades] [MarketStats] Update finished in 1758.1s (Mode: append).
+[2025-12-19 22:35:57] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-19 22:42:58] [TA/Trades] [Trades] Found 1027 symbols. Distributing into 21 batches.
+[2025-12-19 22:42:58] [TA/Trades] [Trades] Starting Batch 1/21 (Parallel)...
+[2025-12-20 00:53:37] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-20 01:02:01] [TA/Trades] [TA] Error reading historic symbols: An error occurred while calling o58.collectToPython
+[2025-12-20 01:02:29] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 50)...
+[2025-12-20 01:14:26] [TA/Trades] [TA] Error reading historic symbols: An error occurred while calling o58.collectToPython
+[2025-12-20 01:16:39] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+[2025-12-20 01:21:04] [TA/Trades] [TA] Error reading historic symbols: An error occurred while calling o58.collectToPython
+[2025-12-20 01:25:24] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-20 01:28:07] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-20 15:14:36] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+[2025-12-20 15:21:26] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-20 15:21:28] [TA/Trades] [TA] Fast Load Success. Found 1027 symbols in cache.
+[2025-12-20 15:21:28] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-20 15:21:28] [TA/Trades] [TA] Processing 5 batches...
+[2025-12-20 15:21:28] [TA/Trades] [TA] Starting Batch 1/5 (250 symbols)...
+[2025-12-20 15:21:28] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-20 15:29:52] [TA/Trades] [TA] Batch Finished: 503.8s
+[2025-12-20 15:29:52] [TA/Trades] [TA] Starting Batch 2/5 (250 symbols)...
+[2025-12-20 15:29:52] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 15:34:56] [TA/Trades] [TA] Batch Finished: 304.8s
+[2025-12-20 15:34:56] [TA/Trades] [TA] Starting Batch 3/5 (250 symbols)...
+[2025-12-20 15:34:56] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 15:37:14] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 15:37:14] [TA/Trades] [TA] Starting Batch 4/5 (250 symbols)...
+[2025-12-20 15:37:14] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 15:39:33] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 15:39:33] [TA/Trades] [TA] Starting Batch 5/5 (27 symbols)...
+[2025-12-20 15:39:33] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-20 15:40:23] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 15:40:23] [TA/Trades] [TA] Update Complete.
+[2025-12-20 15:40:23] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-20 15:40:25] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-17 05:00:00. Running INCREMENTAL update.
+[2025-12-20 15:47:49] [TA/Trades] [MarketStats] Update finished in 445.4s (Mode: append).
+[2025-12-20 15:47:49] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-20 15:51:05] [TA/Trades] [Trades] Found 1027 symbols. Distributing into 5 batches.
+[2025-12-20 15:51:05] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-20 17:30:19] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+[2025-12-20 17:36:47] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-20 17:36:48] [TA/Trades] [TA] Fast Load Success. Found 1027 symbols in cache.
+[2025-12-20 17:36:48] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-20 17:36:48] [TA/Trades] [TA] Processing 5 batches...
+[2025-12-20 17:36:48] [TA/Trades] [TA] Starting Batch 1/5 (250 symbols)...
+[2025-12-20 17:36:48] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-20 17:44:18] [TA/Trades] [TA] Batch Finished: 450.0s
+[2025-12-20 17:44:18] [TA/Trades] [TA] Starting Batch 2/5 (250 symbols)...
+[2025-12-20 17:44:18] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 17:48:54] [TA/Trades] [TA] Batch Finished: 276.3s
+[2025-12-20 17:48:54] [TA/Trades] [TA] Starting Batch 3/5 (250 symbols)...
+[2025-12-20 17:48:54] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 17:51:11] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 17:51:11] [TA/Trades] [TA] Starting Batch 4/5 (250 symbols)...
+[2025-12-20 17:51:11] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 17:53:25] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 17:53:25] [TA/Trades] [TA] Starting Batch 5/5 (27 symbols)...
+[2025-12-20 17:53:25] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-20 17:54:01] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 17:54:01] [TA/Trades] [TA] Update Complete.
+[2025-12-20 18:00:19] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+[2025-12-20 18:06:29] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-20 18:06:30] [TA/Trades] [TA] Fast Load Success. Found 1027 symbols in cache.
+[2025-12-20 18:06:30] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-20 18:06:30] [TA/Trades] [TA] Processing 5 batches...
+[2025-12-20 18:06:30] [TA/Trades] [TA] Starting Batch 1/5 (250 symbols)...
+[2025-12-20 18:06:30] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-20 18:14:02] [TA/Trades] [TA] Batch Finished: 451.3s
+[2025-12-20 18:14:02] [TA/Trades] [TA] Starting Batch 2/5 (250 symbols)...
+[2025-12-20 18:14:02] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 18:18:24] [TA/Trades] [TA] Batch Finished: 262.2s
+[2025-12-20 18:18:24] [TA/Trades] [TA] Starting Batch 3/5 (250 symbols)...
+[2025-12-20 18:18:24] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 18:20:36] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 18:20:36] [TA/Trades] [TA] Starting Batch 4/5 (250 symbols)...
+[2025-12-20 18:20:36] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 18:22:42] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 18:22:42] [TA/Trades] [TA] Starting Batch 5/5 (27 symbols)...
+[2025-12-20 18:22:42] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-20 18:23:25] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 18:23:25] [TA/Trades] [TA] Update Complete.
+[2025-12-20 19:22:17] [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+[2025-12-20 19:34:13] [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+[2025-12-20 19:34:16] [TA/Trades] [TA] Fast Load Success. Found 1027 symbols in cache.
+[2025-12-20 19:34:16] [TA/Trades] [TA] Found 1027 historic symbols.
+[2025-12-20 19:34:16] [TA/Trades] [TA] Processing 5 batches...
+[2025-12-20 19:34:16] [TA/Trades] [TA] Starting Batch 1/5 (250 symbols)...
+[2025-12-20 19:34:16] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2019-05-26 (Warmup)
+[2025-12-20 19:48:27] [TA/Trades] [TA] Batch Finished: 851.3s
+[2025-12-20 19:48:27] [TA/Trades] [TA] Starting Batch 2/5 (250 symbols)...
+[2025-12-20 19:48:27] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 19:57:10] [TA/Trades] [TA] Batch Finished: 522.7s
+[2025-12-20 19:57:10] [TA/Trades] [TA] Starting Batch 3/5 (250 symbols)...
+[2025-12-20 19:57:10] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 20:01:14] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 20:01:14] [TA/Trades] [TA] Starting Batch 4/5 (250 symbols)...
+[2025-12-20 20:01:14] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2021-05-25 (Warmup)
+[2025-12-20 20:05:14] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 20:05:14] [TA/Trades] [TA] Starting Batch 5/5 (27 symbols)...
+[2025-12-20 20:05:14] [TA/Trades]    -> Mode: INCREMENTAL. Loading data since 2022-05-25 (Warmup)
+[2025-12-20 20:06:35] [TA/Trades]    -> No new data to write for this batch.
+[2025-12-20 20:06:35] [TA/Trades] [TA] Update Complete.
+[2025-12-20 20:06:35] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-20 20:06:37] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-19 05:00:00. Running INCREMENTAL update.
+[2025-12-20 20:14:22] [TA/Trades] [MarketStats] No new data found to process.
+[2025-12-20 20:14:22] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-20 20:20:41] [TA/Trades] [Trades] Found 1027 symbols. Distributing into 5 batches.
+[2025-12-20 20:20:41] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-20 20:39:44] [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+[2025-12-20 20:39:53] [TA/Trades] [MarketStats] Found existing stats up to 2025-12-19 05:00:00. Running INCREMENTAL update.
+[2025-12-20 20:47:31] [TA/Trades] [MarketStats] No new data found to process.
+[2025-12-20 20:47:31] [TA/Trades] [Trades] Starting parallel trade generation...
+[2025-12-20 21:08:34] [TA/Trades] [Trades] Found 1027 symbols. Distributing into 5 batches.
+[2025-12-20 21:08:34] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-20 21:19:16] [TA/Trades] [Trades] Batch 1 Finished in 641.7s.
+[2025-12-20 21:19:16] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2025-12-20 21:29:57] [TA/Trades] [Trades] Batch 2 Finished in 641.4s.
+[2025-12-20 21:29:58] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2025-12-20 21:40:54] [TA/Trades] [Trades] Batch 3 Finished in 656.2s.
+[2025-12-20 21:40:54] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2025-12-20 21:52:20] [TA/Trades] [Trades] Batch 4 Finished in 685.8s.
+[2025-12-20 21:52:20] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2025-12-20 22:00:31] [TA/Trades] [Trades] Batch 5 Finished in 491.4s.
+[2025-12-20 22:00:31] [TA/Trades] [Trades] Full Production Rip Complete in 4379.8s.
+[2025-12-21 18:12:14] [TA/Trades] [Export] Starting CSV export by ENTRY YEAR (Spark)...
+[2025-12-21 18:12:28] [TA/Trades] [Export] CRITICAL ERROR during CSV export: An error occurred while calling o52.parquet.
+: java.lang.AssertionError: assertion failed: Conflicting partition column names detected:
+
+	Partition column name list #0: symbol
+	Partition column name list #1: symbol, year
+
+For partitioned table directories, data files should only live in leaf directories.
+And directories at the same level should have the same partition column name.
+Please check the following directories for unexpected files or inconsistent partition column names:
+
+	s3a://russel-data-test/tradesDAY1K/symbol=BFAM
+	s3a://russel-data-test/tradesDAY1K/symbol=LEA
+	s3a://russel-data-test/tradesDAY1K/symbol=CVX
+	s3a://russel-data-test/tradesDAY1K/symbol=TWLO
+	s3a://russel-data-test/tradesDAY1K/symbol=LMND
+	s3a://russel-data-test/tradesDAY1K/symbol=TT
+	s3a://russel-data-test/tradesDAY1K/symbol=DHC
+	s3a://russel-data-test/tradesDAY1K/symbol=PNFP
+	s3a://russel-data-test/tradesDAY1K/symbol=KRC
+	s3a://russel-data-test/tradesDAY1K/symbol=OLPX
+	s3a://russel-data-test/tradesDAY1K/symbol=SPB
+	s3a://russel-data-test/tradesDAY1K/symbol=GLPI
+	s3a://russel-data-test/tradesDAY1K/symbol=LII
+	s3a://russel-data-test/tradesDAY1K/symbol=CMG
+	s3a://russel-data-test/tradesDAY1K/symbol=DOCS
+	s3a://russel-data-test/tradesDAY1K/symbol=FE
+	s3a://russel-data-test/tradesDAY1K/symbol=ALKS
+	s3a://russel-data-test/tradesDAY1K/symbol=FL
+	s3a://russel-data-test/tradesDAY1K/symbol=OI
+	s3a://russel-data-test/tradesDAY1K/symbol=NXPI
+	s3a://russel-data-test/tradesDAY1K/symbol=DLTR
+	s3a://russel-data-test/tradesDAY1K/symbol=BDN
+	s3a://russel-data-test/tradesDAY1K/symbol=ALGM
+	s3a://russel-data-test/tradesDAY1K/symbol=TFC
+	s3a://russel-data-test/tradesDAY1K/symbol=HBAN
+	s3a://russel-data-test/tradesDAY1K/symbol=CARR
+	s3a://russel-data-test/tradesDAY1K/symbol=EIX
+	s3a://russel-data-test/tradesDAY1K/symbol=DAR
+	s3a://russel-data-test/tradesDAY1K/symbol=M
+	s3a://russel-data-test/tradesDAY1K/symbol=BDX
+	s3a://russel-data-test/tradesDAY1K/symbol=PPG
+	s3a://russel-data-test/tradesDAY1K/symbol=WEN
+	s3a://russel-data-test/tradesDAY1K/symbol=L
+	s3a://russel-data-test/tradesDAY1K/symbol=TAP
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL
+	s3a://russel-data-test/tradesDAY1K/symbol=YUMC
+	s3a://russel-data-test/tradesDAY1K/symbol=CPRT
+	s3a://russel-data-test/tradesDAY1K/symbol=NOW
+	s3a://russel-data-test/tradesDAY1K/symbol=NVT
+	s3a://russel-data-test/tradesDAY1K/symbol=DOV
+	s3a://russel-data-test/tradesDAY1K/symbol=JBGS
+	s3a://russel-data-test/tradesDAY1K/symbol=AL
+	s3a://russel-data-test/tradesDAY1K/symbol=PCG
+	s3a://russel-data-test/tradesDAY1K/symbol=CCL
+	s3a://russel-data-test/tradesDAY1K/symbol=KSS
+	s3a://russel-data-test/tradesDAY1K/symbol=ETR
+	s3a://russel-data-test/tradesDAY1K/symbol=QS
+	s3a://russel-data-test/tradesDAY1K/symbol=FIVE
+	s3a://russel-data-test/tradesDAY1K/symbol=LDOS
+	s3a://russel-data-test/tradesDAY1K/symbol=MCHP
+	s3a://russel-data-test/tradesDAY1K/symbol=BURL
+	s3a://russel-data-test/tradesDAY1K/symbol=ZM
+	s3a://russel-data-test/tradesDAY1K/symbol=MCK
+	s3a://russel-data-test/tradesDAY1K/symbol=ADT
+	s3a://russel-data-test/tradesDAY1K/symbol=FLS
+	s3a://russel-data-test/tradesDAY1K/symbol=LCID
+	s3a://russel-data-test/tradesDAY1K/symbol=ODFL
+	s3a://russel-data-test/tradesDAY1K/symbol=SPG
+	s3a://russel-data-test/tradesDAY1K/symbol=FAF
+	s3a://russel-data-test/tradesDAY1K/symbol=TOL
+	s3a://russel-data-test/tradesDAY1K/symbol=ALLY
+	s3a://russel-data-test/tradesDAY1K/symbol=PTC
+	s3a://russel-data-test/tradesDAY1K/symbol=RSG
+	s3a://russel-data-test/tradesDAY1K/symbol=GOOG
+	s3a://russel-data-test/tradesDAY1K/symbol=NFE
+	s3a://russel-data-test/tradesDAY1K/symbol=NOV
+	s3a://russel-data-test/tradesDAY1K/symbol=JEF
+	s3a://russel-data-test/tradesDAY1K/symbol=NCNO
+	s3a://russel-data-test/tradesDAY1K/symbol=CI
+	s3a://russel-data-test/tradesDAY1K/symbol=CSX
+	s3a://russel-data-test/tradesDAY1K/symbol=BBY
+	s3a://russel-data-test/tradesDAY1K/symbol=BG
+	s3a://russel-data-test/tradesDAY1K/symbol=UAA
+	s3a://russel-data-test/tradesDAY1K/symbol=CTVA
+	s3a://russel-data-test/tradesDAY1K/symbol=AMAT
+	s3a://russel-data-test/tradesDAY1K/symbol=EPAM
+	s3a://russel-data-test/tradesDAY1K/symbol=JHG
+	s3a://russel-data-test/tradesDAY1K/symbol=FLR
+	s3a://russel-data-test/tradesDAY1K/symbol=AVT
+	s3a://russel-data-test/tradesDAY1K/symbol=ACM
+	s3a://russel-data-test/tradesDAY1K/symbol=CPB
+	s3a://russel-data-test/tradesDAY1K/symbol=APLE
+	s3a://russel-data-test/tradesDAY1K/symbol=SITE
+	s3a://russel-data-test/tradesDAY1K/symbol=AI
+	s3a://russel-data-test/tradesDAY1K/symbol=IPGP
+	s3a://russel-data-test/tradesDAY1K/symbol=MTN
+	s3a://russel-data-test/tradesDAY1K/symbol=INTC
+	s3a://russel-data-test/tradesDAY1K/symbol=BAC
+	s3a://russel-data-test/tradesDAY1K/symbol=WSC
+	s3a://russel-data-test/tradesDAY1K/symbol=MP
+	s3a://russel-data-test/tradesDAY1K/symbol=VTR
+	s3a://russel-data-test/tradesDAY1K/symbol=GNRC
+	s3a://russel-data-test/tradesDAY1K/symbol=WAB
+	s3a://russel-data-test/tradesDAY1K/symbol=GIS
+	s3a://russel-data-test/tradesDAY1K/symbol=PLNT
+	s3a://russel-data-test/tradesDAY1K/symbol=LAD
+	s3a://russel-data-test/tradesDAY1K/symbol=NEE
+	s3a://russel-data-test/tradesDAY1K/symbol=LRCX
+	s3a://russel-data-test/tradesDAY1K/symbol=PFG
+	s3a://russel-data-test/tradesDAY1K/symbol=APO
+	s3a://russel-data-test/tradesDAY1K/symbol=MTZ
+	s3a://russel-data-test/tradesDAY1K/symbol=DRI
+	s3a://russel-data-test/tradesDAY1K/symbol=MKTX
+	s3a://russel-data-test/tradesDAY1K/symbol=PNW
+	s3a://russel-data-test/tradesDAY1K/symbol=SNOW
+	s3a://russel-data-test/tradesDAY1K/symbol=AVB
+	s3a://russel-data-test/tradesDAY1K/symbol=JAZZ
+	s3a://russel-data-test/tradesDAY1K/symbol=KR
+	s3a://russel-data-test/tradesDAY1K/symbol=ALL
+	s3a://russel-data-test/tradesDAY1K/symbol=LSCC
+	s3a://russel-data-test/tradesDAY1K/symbol=COO
+	s3a://russel-data-test/tradesDAY1K/symbol=GH
+	s3a://russel-data-test/tradesDAY1K/symbol=ESRT
+	s3a://russel-data-test/tradesDAY1K/symbol=FND
+	s3a://russel-data-test/tradesDAY1K/symbol=RES
+	s3a://russel-data-test/tradesDAY1K/symbol=AZTA
+	s3a://russel-data-test/tradesDAY1K/symbol=CR
+	s3a://russel-data-test/tradesDAY1K/symbol=LAZ
+	s3a://russel-data-test/tradesDAY1K/symbol=STZ
+	s3a://russel-data-test/tradesDAY1K/symbol=WU
+	s3a://russel-data-test/tradesDAY1K/symbol=LIN
+	s3a://russel-data-test/tradesDAY1K/symbol=DNA
+	s3a://russel-data-test/tradesDAY1K/symbol=RH
+	s3a://russel-data-test/tradesDAY1K/symbol=COST
+	s3a://russel-data-test/tradesDAY1K/symbol=RF
+	s3a://russel-data-test/tradesDAY1K/symbol=KEY
+	s3a://russel-data-test/tradesDAY1K/symbol=COHR
+	s3a://russel-data-test/tradesDAY1K/symbol=APA
+	s3a://russel-data-test/tradesDAY1K/symbol=ORI
+	s3a://russel-data-test/tradesDAY1K/symbol=CFR
+	s3a://russel-data-test/tradesDAY1K/symbol=SMG
+	s3a://russel-data-test/tradesDAY1K/symbol=FNB
+	s3a://russel-data-test/tradesDAY1K/symbol=MAR
+	s3a://russel-data-test/tradesDAY1K/symbol=INCY
+	s3a://russel-data-test/tradesDAY1K/symbol=WELL
+	s3a://russel-data-test/tradesDAY1K/symbol=FTV
+	s3a://russel-data-test/tradesDAY1K/symbol=AMGN
+	s3a://russel-data-test/tradesDAY1K/symbol=HUBB
+	s3a://russel-data-test/tradesDAY1K/symbol=VICI
+	s3a://russel-data-test/tradesDAY1K/symbol=CRWD
+	s3a://russel-data-test/tradesDAY1K/symbol=ELS
+	s3a://russel-data-test/tradesDAY1K/symbol=VOYA
+	s3a://russel-data-test/tradesDAY1K/symbol=LAMR
+	s3a://russel-data-test/tradesDAY1K/symbol=KO
+	s3a://russel-data-test/tradesDAY1K/symbol=QRVO
+	s3a://russel-data-test/tradesDAY1K/symbol=BEN
+	s3a://russel-data-test/tradesDAY1K/symbol=BWA
+	s3a://russel-data-test/tradesDAY1K/symbol=DOX
+	s3a://russel-data-test/tradesDAY1K/symbol=ERIE
+	s3a://russel-data-test/tradesDAY1K/symbol=DLR
+	s3a://russel-data-test/tradesDAY1K/symbol=SCHW
+	s3a://russel-data-test/tradesDAY1K/symbol=NYT
+	s3a://russel-data-test/tradesDAY1K/symbol=KEYS
+	s3a://russel-data-test/tradesDAY1K/symbol=HPP
+	s3a://russel-data-test/tradesDAY1K/symbol=OGE
+	s3a://russel-data-test/tradesDAY1K/symbol=LNG
+	s3a://russel-data-test/tradesDAY1K/symbol=DINO
+	s3a://russel-data-test/tradesDAY1K/symbol=MGM
+	s3a://russel-data-test/tradesDAY1K/symbol=CGNX
+	s3a://russel-data-test/tradesDAY1K/symbol=WDAY
+	s3a://russel-data-test/tradesDAY1K/symbol=TER
+	s3a://russel-data-test/tradesDAY1K/symbol=CNDT
+	s3a://russel-data-test/tradesDAY1K/symbol=EL
+	s3a://russel-data-test/tradesDAY1K/symbol=WDC
+	s3a://russel-data-test/tradesDAY1K/symbol=MAA
+	s3a://russel-data-test/tradesDAY1K/symbol=IBM
+	s3a://russel-data-test/tradesDAY1K/symbol=BRKR
+	s3a://russel-data-test/tradesDAY1K/symbol=PSA
+	s3a://russel-data-test/tradesDAY1K/symbol=NEU
+	s3a://russel-data-test/tradesDAY1K/symbol=PM
+	s3a://russel-data-test/tradesDAY1K/symbol=MTG
+	s3a://russel-data-test/tradesDAY1K/symbol=TDOC
+	s3a://russel-data-test/tradesDAY1K/symbol=OKE
+	s3a://russel-data-test/tradesDAY1K/symbol=HIW
+	s3a://russel-data-test/tradesDAY1K/symbol=C
+	s3a://russel-data-test/tradesDAY1K/symbol=ZTS
+	s3a://russel-data-test/tradesDAY1K/symbol=PGR
+	s3a://russel-data-test/tradesDAY1K/symbol=NCLH
+	s3a://russel-data-test/tradesDAY1K/symbol=BR
+	s3a://russel-data-test/tradesDAY1K/symbol=REXR
+	s3a://russel-data-test/tradesDAY1K/symbol=LVS
+	s3a://russel-data-test/tradesDAY1K/symbol=AXON
+	s3a://russel-data-test/tradesDAY1K/symbol=VMI
+	s3a://russel-data-test/tradesDAY1K/symbol=ES
+	s3a://russel-data-test/tradesDAY1K/symbol=FOUR
+	s3a://russel-data-test/tradesDAY1K/symbol=PEP
+	s3a://russel-data-test/tradesDAY1K/symbol=OPEN
+	s3a://russel-data-test/tradesDAY1K/symbol=RITM
+	s3a://russel-data-test/tradesDAY1K/symbol=ON
+	s3a://russel-data-test/tradesDAY1K/symbol=BLK
+	s3a://russel-data-test/tradesDAY1K/symbol=ADI
+	s3a://russel-data-test/tradesDAY1K/symbol=TRN
+	s3a://russel-data-test/tradesDAY1K/symbol=STE
+	s3a://russel-data-test/tradesDAY1K/symbol=ALK
+	s3a://russel-data-test/tradesDAY1K/symbol=BC
+	s3a://russel-data-test/tradesDAY1K/symbol=THS
+	s3a://russel-data-test/tradesDAY1K/symbol=PRU
+	s3a://russel-data-test/tradesDAY1K/symbol=AR
+	s3a://russel-data-test/tradesDAY1K/symbol=SNPS
+	s3a://russel-data-test/tradesDAY1K/symbol=TMUS
+	s3a://russel-data-test/tradesDAY1K/symbol=D
+	s3a://russel-data-test/tradesDAY1K/symbol=AIV
+	s3a://russel-data-test/tradesDAY1K/symbol=TYL
+	s3a://russel-data-test/tradesDAY1K/symbol=PNC
+	s3a://russel-data-test/tradesDAY1K/symbol=MAS
+	s3a://russel-data-test/tradesDAY1K/symbol=TJX
+	s3a://russel-data-test/tradesDAY1K/symbol=MANH
+	s3a://russel-data-test/tradesDAY1K/symbol=GOCO
+	s3a://russel-data-test/tradesDAY1K/symbol=LMT
+	s3a://russel-data-test/tradesDAY1K/symbol=RPM
+	s3a://russel-data-test/tradesDAY1K/symbol=VFC
+	s3a://russel-data-test/tradesDAY1K/symbol=GO
+	s3a://russel-data-test/tradesDAY1K/symbol=WOOF
+	s3a://russel-data-test/tradesDAY1K/symbol=BKNG
+	s3a://russel-data-test/tradesDAY1K/symbol=CVAC
+	s3a://russel-data-test/tradesDAY1K/symbol=NAVI
+	s3a://russel-data-test/tradesDAY1K/symbol=REG
+	s3a://russel-data-test/tradesDAY1K/symbol=CLF
+	s3a://russel-data-test/tradesDAY1K/symbol=CINF
+	s3a://russel-data-test/tradesDAY1K/symbol=MDLZ
+	s3a://russel-data-test/tradesDAY1K/symbol=TKR
+	s3a://russel-data-test/tradesDAY1K/symbol=OLN
+	s3a://russel-data-test/tradesDAY1K/symbol=TRU
+	s3a://russel-data-test/tradesDAY1K/symbol=AMP
+	s3a://russel-data-test/tradesDAY1K/symbol=RCL
+	s3a://russel-data-test/tradesDAY1K/symbol=CASY
+	s3a://russel-data-test/tradesDAY1K/symbol=APD
+	s3a://russel-data-test/tradesDAY1K/symbol=MPWR
+	s3a://russel-data-test/tradesDAY1K/symbol=PRGO
+	s3a://russel-data-test/tradesDAY1K/symbol=R
+	s3a://russel-data-test/tradesDAY1K/symbol=G
+	s3a://russel-data-test/tradesDAY1K/symbol=SPR
+	s3a://russel-data-test/tradesDAY1K/symbol=HUBS
+	s3a://russel-data-test/tradesDAY1K/symbol=ESAB
+	s3a://russel-data-test/tradesDAY1K/symbol=AWI
+	s3a://russel-data-test/tradesDAY1K/symbol=CMI
+	s3a://russel-data-test/tradesDAY1K/symbol=FBIN
+	s3a://russel-data-test/tradesDAY1K/symbol=CCI
+	s3a://russel-data-test/tradesDAY1K/symbol=HUN
+	s3a://russel-data-test/tradesDAY1K/symbol=HLT
+	s3a://russel-data-test/tradesDAY1K/symbol=KMI
+	s3a://russel-data-test/tradesDAY1K/symbol=CRI
+	s3a://russel-data-test/tradesDAY1K/symbol=CRM
+	s3a://russel-data-test/tradesDAY1K/symbol=NXST
+	s3a://russel-data-test/tradesDAY1K/symbol=AMD
+	s3a://russel-data-test/tradesDAY1K/symbol=CERT
+	s3a://russel-data-test/tradesDAY1K/symbol=EOG
+	s3a://russel-data-test/tradesDAY1K/symbol=WBD
+	s3a://russel-data-test/tradesDAY1K/symbol=ST
+	s3a://russel-data-test/tradesDAY1K/symbol=CF
+	s3a://russel-data-test/tradesDAY1K/symbol=PAYC
+	s3a://russel-data-test/tradesDAY1K/symbol=ILMN
+	s3a://russel-data-test/tradesDAY1K/symbol=MUR
+	s3a://russel-data-test/tradesDAY1K/symbol=CABO
+	s3a://russel-data-test/tradesDAY1K/symbol=IART
+	s3a://russel-data-test/tradesDAY1K/symbol=CAG
+	s3a://russel-data-test/tradesDAY1K/symbol=MORN
+	s3a://russel-data-test/tradesDAY1K/symbol=GT
+	s3a://russel-data-test/tradesDAY1K/symbol=BYD
+	s3a://russel-data-test/tradesDAY1K/symbol=CNP
+	s3a://russel-data-test/tradesDAY1K/symbol=OC
+	s3a://russel-data-test/tradesDAY1K/symbol=TFSL
+	s3a://russel-data-test/tradesDAY1K/symbol=PB
+	s3a://russel-data-test/tradesDAY1K/symbol=REYN
+	s3a://russel-data-test/tradesDAY1K/symbol=ETSY
+	s3a://russel-data-test/tradesDAY1K/symbol=AGO
+	s3a://russel-data-test/tradesDAY1K/symbol=MMM
+	s3a://russel-data-test/tradesDAY1K/symbol=MKSI
+	s3a://russel-data-test/tradesDAY1K/symbol=BALL
+	s3a://russel-data-test/tradesDAY1K/symbol=PSX
+	s3a://russel-data-test/tradesDAY1K/symbol=LUV
+	s3a://russel-data-test/tradesDAY1K/symbol=NSA
+	s3a://russel-data-test/tradesDAY1K/symbol=MCW
+	s3a://russel-data-test/tradesDAY1K/symbol=DTE
+	s3a://russel-data-test/tradesDAY1K/symbol=UGI
+	s3a://russel-data-test/tradesDAY1K/symbol=IR
+	s3a://russel-data-test/tradesDAY1K/symbol=EQT
+	s3a://russel-data-test/tradesDAY1K/symbol=MTB
+	s3a://russel-data-test/tradesDAY1K/symbol=LBRDA
+	s3a://russel-data-test/tradesDAY1K/symbol=SCI
+	s3a://russel-data-test/tradesDAY1K/symbol=DOW
+	s3a://russel-data-test/tradesDAY1K/symbol=BIIB
+	s3a://russel-data-test/tradesDAY1K/symbol=EWBC
+	s3a://russel-data-test/tradesDAY1K/symbol=DOCU
+	s3a://russel-data-test/tradesDAY1K/symbol=SIRI
+	s3a://russel-data-test/tradesDAY1K/symbol=CHPT
+	s3a://russel-data-test/tradesDAY1K/symbol=GM
+	s3a://russel-data-test/tradesDAY1K/symbol=DDOG
+	s3a://russel-data-test/tradesDAY1K/symbol=CTSH
+	s3a://russel-data-test/tradesDAY1K/symbol=CC
+	s3a://russel-data-test/tradesDAY1K/symbol=BPOP
+	s3a://russel-data-test/tradesDAY1K/symbol=DVA
+	s3a://russel-data-test/tradesDAY1K/symbol=JCI
+	s3a://russel-data-test/tradesDAY1K/symbol=OXY
+	s3a://russel-data-test/tradesDAY1K/symbol=APTV
+	s3a://russel-data-test/tradesDAY1K/symbol=RIG
+	s3a://russel-data-test/tradesDAY1K/symbol=POST
+	s3a://russel-data-test/tradesDAY1K/symbol=ASH
+	s3a://russel-data-test/tradesDAY1K/symbol=CPA
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP
+	s3a://russel-data-test/tradesDAY1K/symbol=JKHY
+	s3a://russel-data-test/tradesDAY1K/symbol=PARA
+	s3a://russel-data-test/tradesDAY1K/symbol=DECK
+	s3a://russel-data-test/tradesDAY1K/symbol=DRVN
+	s3a://russel-data-test/tradesDAY1K/symbol=VLO
+	s3a://russel-data-test/tradesDAY1K/symbol=MD
+	s3a://russel-data-test/tradesDAY1K/symbol=IEX
+	s3a://russel-data-test/tradesDAY1K/symbol=DAL
+	s3a://russel-data-test/tradesDAY1K/symbol=IDXX
+	s3a://russel-data-test/tradesDAY1K/symbol=RHI
+	s3a://russel-data-test/tradesDAY1K/symbol=UHS
+	s3a://russel-data-test/tradesDAY1K/symbol=TSN
+	s3a://russel-data-test/tradesDAY1K/symbol=HE
+	s3a://russel-data-test/tradesDAY1K/symbol=SNDR
+	s3a://russel-data-test/tradesDAY1K/symbol=PTON
+	s3a://russel-data-test/tradesDAY1K/symbol=CRL
+	s3a://russel-data-test/tradesDAY1K/symbol=BYND
+	s3a://russel-data-test/tradesDAY1K/symbol=JAMF
+	s3a://russel-data-test/tradesDAY1K/symbol=TRIP
+	s3a://russel-data-test/tradesDAY1K/symbol=SNA
+	s3a://russel-data-test/tradesDAY1K/symbol=FRT
+	s3a://russel-data-test/tradesDAY1K/symbol=IBKR
+	s3a://russel-data-test/tradesDAY1K/symbol=KLAC
+	s3a://russel-data-test/tradesDAY1K/symbol=PINS
+	s3a://russel-data-test/tradesDAY1K/symbol=DXC
+	s3a://russel-data-test/tradesDAY1K/symbol=EGP
+	s3a://russel-data-test/tradesDAY1K/symbol=SFM
+	s3a://russel-data-test/tradesDAY1K/symbol=LZ
+	s3a://russel-data-test/tradesDAY1K/symbol=VRT
+	s3a://russel-data-test/tradesDAY1K/symbol=XRAY
+	s3a://russel-data-test/tradesDAY1K/symbol=T
+	s3a://russel-data-test/tradesDAY1K/symbol=CMCSA
+	s3a://russel-data-test/tradesDAY1K/symbol=CME
+	s3a://russel-data-test/tradesDAY1K/symbol=AJG
+	s3a://russel-data-test/tradesDAY1K/symbol=SEIC
+	s3a://russel-data-test/tradesDAY1K/symbol=EVRG
+	s3a://russel-data-test/tradesDAY1K/symbol=DEI
+	s3a://russel-data-test/tradesDAY1K/symbol=APH
+	s3a://russel-data-test/tradesDAY1K/symbol=PCTY
+	s3a://russel-data-test/tradesDAY1K/symbol=KIM
+	s3a://russel-data-test/tradesDAY1K/symbol=DE
+	s3a://russel-data-test/tradesDAY1K/symbol=NNN
+	s3a://russel-data-test/tradesDAY1K/symbol=YUM
+	s3a://russel-data-test/tradesDAY1K/symbol=ENTG
+	s3a://russel-data-test/tradesDAY1K/symbol=EQIX
+	s3a://russel-data-test/tradesDAY1K/symbol=DV
+	s3a://russel-data-test/tradesDAY1K/symbol=OKTA
+	s3a://russel-data-test/tradesDAY1K/symbol=PWR
+	s3a://russel-data-test/tradesDAY1K/symbol=Z
+	s3a://russel-data-test/tradesDAY1K/symbol=CHTR
+	s3a://russel-data-test/tradesDAY1K/symbol=WWD
+	s3a://russel-data-test/tradesDAY1K/symbol=NEM
+	s3a://russel-data-test/tradesDAY1K/symbol=W
+	s3a://russel-data-test/tradesDAY1K/symbol=SWKS
+	s3a://russel-data-test/tradesDAY1K/symbol=LEG
+	s3a://russel-data-test/tradesDAY1K/symbol=IDA
+	s3a://russel-data-test/tradesDAY1K/symbol=CCK
+	s3a://russel-data-test/tradesDAY1K/symbol=DTM
+	s3a://russel-data-test/tradesDAY1K/symbol=AFL
+	s3a://russel-data-test/tradesDAY1K/symbol=AON
+	s3a://russel-data-test/tradesDAY1K/symbol=RMD
+	s3a://russel-data-test/tradesDAY1K/symbol=XPO
+	s3a://russel-data-test/tradesDAY1K/symbol=ITT
+	s3a://russel-data-test/tradesDAY1K/symbol=PANW
+	s3a://russel-data-test/tradesDAY1K/symbol=WAT
+	s3a://russel-data-test/tradesDAY1K/symbol=ROST
+	s3a://russel-data-test/tradesDAY1K/symbol=BKR
+	s3a://russel-data-test/tradesDAY1K/symbol=RYAN
+	s3a://russel-data-test/tradesDAY1K/symbol=NTRS
+	s3a://russel-data-test/tradesDAY1K/symbol=AA
+	s3a://russel-data-test/tradesDAY1K/symbol=CCCS
+	s3a://russel-data-test/tradesDAY1K/symbol=KHC
+	s3a://russel-data-test/tradesDAY1K/symbol=HON
+	s3a://russel-data-test/tradesDAY1K/symbol=VRTX
+	s3a://russel-data-test/tradesDAY1K/symbol=MSI
+	s3a://russel-data-test/tradesDAY1K/symbol=SLB
+	s3a://russel-data-test/tradesDAY1K/symbol=NDAQ
+	s3a://russel-data-test/tradesDAY1K/symbol=SAM
+	s3a://russel-data-test/tradesDAY1K/symbol=ADP
+	s3a://russel-data-test/tradesDAY1K/symbol=HSIC
+	s3a://russel-data-test/tradesDAY1K/symbol=FHB
+	s3a://russel-data-test/tradesDAY1K/symbol=PINC
+	s3a://russel-data-test/tradesDAY1K/symbol=CVNA
+	s3a://russel-data-test/tradesDAY1K/symbol=HAIN
+	s3a://russel-data-test/tradesDAY1K/symbol=BLD
+	s3a://russel-data-test/tradesDAY1K/symbol=TEAM
+	s3a://russel-data-test/tradesDAY1K/symbol=SJM
+	s3a://russel-data-test/tradesDAY1K/symbol=DKNG
+	s3a://russel-data-test/tradesDAY1K/symbol=NKTR
+	s3a://russel-data-test/tradesDAY1K/symbol=MPW
+	s3a://russel-data-test/tradesDAY1K/symbol=AMH
+	s3a://russel-data-test/tradesDAY1K/symbol=VSAT
+	s3a://russel-data-test/tradesDAY1K/symbol=ROP
+	s3a://russel-data-test/tradesDAY1K/symbol=OMC
+	s3a://russel-data-test/tradesDAY1K/symbol=WLK
+	s3a://russel-data-test/tradesDAY1K/symbol=MDB
+	s3a://russel-data-test/tradesDAY1K/symbol=KMX
+	s3a://russel-data-test/tradesDAY1K/symbol=FTDR
+	s3a://russel-data-test/tradesDAY1K/symbol=TTEK
+	s3a://russel-data-test/tradesDAY1K/symbol=SNX
+	s3a://russel-data-test/tradesDAY1K/symbol=WMT
+	s3a://russel-data-test/tradesDAY1K/symbol=NUS
+	s3a://russel-data-test/tradesDAY1K/symbol=CHRW
+	s3a://russel-data-test/tradesDAY1K/symbol=LYFT
+	s3a://russel-data-test/tradesDAY1K/symbol=LNT
+	s3a://russel-data-test/tradesDAY1K/symbol=CSL
+	s3a://russel-data-test/tradesDAY1K/symbol=HCA
+	s3a://russel-data-test/tradesDAY1K/symbol=BA
+	s3a://russel-data-test/tradesDAY1K/symbol=FMC
+	s3a://russel-data-test/tradesDAY1K/symbol=NVR
+	s3a://russel-data-test/tradesDAY1K/symbol=CB
+	s3a://russel-data-test/tradesDAY1K/symbol=FSLR
+	s3a://russel-data-test/tradesDAY1K/symbol=COR
+	s3a://russel-data-test/tradesDAY1K/symbol=BJ
+	s3a://russel-data-test/tradesDAY1K/symbol=TTC
+	s3a://russel-data-test/tradesDAY1K/symbol=DLB
+	s3a://russel-data-test/tradesDAY1K/symbol=FDS
+	s3a://russel-data-test/tradesDAY1K/symbol=ALNY
+	s3a://russel-data-test/tradesDAY1K/symbol=TMO
+	s3a://russel-data-test/tradesDAY1K/symbol=CBRE
+	s3a://russel-data-test/tradesDAY1K/symbol=OZK
+	s3a://russel-data-test/tradesDAY1K/symbol=WYNN
+	s3a://russel-data-test/tradesDAY1K/symbol=PKG
+	s3a://russel-data-test/tradesDAY1K/symbol=VRSN
+	s3a://russel-data-test/tradesDAY1K/symbol=DHI
+	s3a://russel-data-test/tradesDAY1K/symbol=FWONK
+	s3a://russel-data-test/tradesDAY1K/symbol=LLY
+	s3a://russel-data-test/tradesDAY1K/symbol=JBLU
+	s3a://russel-data-test/tradesDAY1K/symbol=CPRI
+	s3a://russel-data-test/tradesDAY1K/symbol=XEL
+	s3a://russel-data-test/tradesDAY1K/symbol=OMF
+	s3a://russel-data-test/tradesDAY1K/symbol=XYL
+	s3a://russel-data-test/tradesDAY1K/symbol=ENOV
+	s3a://russel-data-test/tradesDAY1K/symbol=LPLA
+	s3a://russel-data-test/tradesDAY1K/symbol=FIS
+	s3a://russel-data-test/tradesDAY1K/symbol=MLM
+	s3a://russel-data-test/tradesDAY1K/symbol=MSGS
+	s3a://russel-data-test/tradesDAY1K/symbol=FWONA
+	s3a://russel-data-test/tradesDAY1K/symbol=NLY
+	s3a://russel-data-test/tradesDAY1K/symbol=GEN
+	s3a://russel-data-test/tradesDAY1K/symbol=VEEV
+	s3a://russel-data-test/tradesDAY1K/symbol=HIG
+	s3a://russel-data-test/tradesDAY1K/symbol=NWSA
+	s3a://russel-data-test/tradesDAY1K/symbol=FOX
+	s3a://russel-data-test/tradesDAY1K/symbol=MOS
+	s3a://russel-data-test/tradesDAY1K/symbol=DBX
+	s3a://russel-data-test/tradesDAY1K/symbol=IPG
+	s3a://russel-data-test/tradesDAY1K/symbol=TDS
+	s3a://russel-data-test/tradesDAY1K/symbol=GNTX
+	s3a://russel-data-test/tradesDAY1K/symbol=PLUG
+	s3a://russel-data-test/tradesDAY1K/symbol=FICO
+	s3a://russel-data-test/tradesDAY1K/symbol=CDNS
+	s3a://russel-data-test/tradesDAY1K/symbol=KKR
+	s3a://russel-data-test/tradesDAY1K/symbol=AMT
+	s3a://russel-data-test/tradesDAY1K/symbol=TXT
+	s3a://russel-data-test/tradesDAY1K/symbol=UNIT
+	s3a://russel-data-test/tradesDAY1K/symbol=BMY
+	s3a://russel-data-test/tradesDAY1K/symbol=HPE
+	s3a://russel-data-test/tradesDAY1K/symbol=J
+	s3a://russel-data-test/tradesDAY1K/symbol=HUM
+	s3a://russel-data-test/tradesDAY1K/symbol=PTEN
+	s3a://russel-data-test/tradesDAY1K/symbol=WBA
+	s3a://russel-data-test/tradesDAY1K/symbol=WH
+	s3a://russel-data-test/tradesDAY1K/symbol=RBLX
+	s3a://russel-data-test/tradesDAY1K/symbol=USB
+	s3a://russel-data-test/tradesDAY1K/symbol=THO
+	s3a://russel-data-test/tradesDAY1K/symbol=ABT
+	s3a://russel-data-test/tradesDAY1K/symbol=SUI
+	s3a://russel-data-test/tradesDAY1K/symbol=SM
+	s3a://russel-data-test/tradesDAY1K/symbol=HBI
+	s3a://russel-data-test/tradesDAY1K/symbol=SF
+	s3a://russel-data-test/tradesDAY1K/symbol=CMS
+	s3a://russel-data-test/tradesDAY1K/symbol=CHE
+	s3a://russel-data-test/tradesDAY1K/symbol=ASB
+	s3a://russel-data-test/tradesDAY1K/symbol=REGN
+	s3a://russel-data-test/tradesDAY1K/symbol=CVS
+	s3a://russel-data-test/tradesDAY1K/symbol=ROK
+	s3a://russel-data-test/tradesDAY1K/symbol=DHR
+	s3a://russel-data-test/tradesDAY1K/symbol=MDT
+	s3a://russel-data-test/tradesDAY1K/symbol=RJF
+	s3a://russel-data-test/tradesDAY1K/symbol=FSLY
+	s3a://russel-data-test/tradesDAY1K/symbol=NABL
+	s3a://russel-data-test/tradesDAY1K/symbol=FOXA
+	s3a://russel-data-test/tradesDAY1K/symbol=PVH
+	s3a://russel-data-test/tradesDAY1K/symbol=COMM
+	s3a://russel-data-test/tradesDAY1K/symbol=HXL
+	s3a://russel-data-test/tradesDAY1K/symbol=FCNCA
+	s3a://russel-data-test/tradesDAY1K/symbol=ANET
+	s3a://russel-data-test/tradesDAY1K/symbol=NTAP
+	s3a://russel-data-test/tradesDAY1K/symbol=FTNT
+	s3a://russel-data-test/tradesDAY1K/symbol=KNX
+	s3a://russel-data-test/tradesDAY1K/symbol=BK
+	s3a://russel-data-test/tradesDAY1K/symbol=ETN
+	s3a://russel-data-test/tradesDAY1K/symbol=CNXC
+	s3a://russel-data-test/tradesDAY1K/symbol=TTD
+	s3a://russel-data-test/tradesDAY1K/symbol=ZS
+	s3a://russel-data-test/tradesDAY1K/symbol=ECL
+	s3a://russel-data-test/tradesDAY1K/symbol=MSCI
+	s3a://russel-data-test/tradesDAY1K/symbol=NVCR
+	s3a://russel-data-test/tradesDAY1K/symbol=TSCO
+	s3a://russel-data-test/tradesDAY1K/symbol=LPX
+	s3a://russel-data-test/tradesDAY1K/symbol=IVZ
+	s3a://russel-data-test/tradesDAY1K/symbol=ADNT
+	s3a://russel-data-test/tradesDAY1K/symbol=BEPC
+	s3a://russel-data-test/tradesDAY1K/symbol=ITW
+	s3a://russel-data-test/tradesDAY1K/symbol=BX
+	s3a://russel-data-test/tradesDAY1K/symbol=CE
+	s3a://russel-data-test/tradesDAY1K/symbol=SON
+	s3a://russel-data-test/tradesDAY1K/symbol=PG
+	s3a://russel-data-test/tradesDAY1K/symbol=TNL
+	s3a://russel-data-test/tradesDAY1K/symbol=AXTA
+	s3a://russel-data-test/tradesDAY1K/symbol=FDX
+	s3a://russel-data-test/tradesDAY1K/symbol=EA
+	s3a://russel-data-test/tradesDAY1K/symbol=BSY
+	s3a://russel-data-test/tradesDAY1K/symbol=AMZN
+	s3a://russel-data-test/tradesDAY1K/symbol=U
+	s3a://russel-data-test/tradesDAY1K/symbol=NVDA
+	s3a://russel-data-test/tradesDAY1K/symbol=HAL
+	s3a://russel-data-test/tradesDAY1K/symbol=RPRX
+	s3a://russel-data-test/tradesDAY1K/symbol=HD
+	s3a://russel-data-test/tradesDAY1K/symbol=UBER
+	s3a://russel-data-test/tradesDAY1K/symbol=AMCX
+	s3a://russel-data-test/tradesDAY1K/symbol=INGR
+	s3a://russel-data-test/tradesDAY1K/symbol=SHC
+	s3a://russel-data-test/tradesDAY1K/symbol=FG
+	s3a://russel-data-test/tradesDAY1K/symbol=NBR
+	s3a://russel-data-test/tradesDAY1K/symbol=AMC
+	s3a://russel-data-test/tradesDAY1K/symbol=MAT
+	s3a://russel-data-test/tradesDAY1K/symbol=ZBH
+	s3a://russel-data-test/tradesDAY1K/symbol=DD
+	s3a://russel-data-test/tradesDAY1K/symbol=JLL
+	s3a://russel-data-test/tradesDAY1K/symbol=BSX
+	s3a://russel-data-test/tradesDAY1K/symbol=SRPT
+	s3a://russel-data-test/tradesDAY1K/symbol=CACI
+	s3a://russel-data-test/tradesDAY1K/symbol=XRX
+	s3a://russel-data-test/tradesDAY1K/symbol=AZO
+	s3a://russel-data-test/tradesDAY1K/symbol=SSRM
+	s3a://russel-data-test/tradesDAY1K/symbol=DT
+	s3a://russel-data-test/tradesDAY1K/symbol=PRI
+	s3a://russel-data-test/tradesDAY1K/symbol=AMED
+	s3a://russel-data-test/tradesDAY1K/symbol=H
+	s3a://russel-data-test/tradesDAY1K/symbol=MMC
+	s3a://russel-data-test/tradesDAY1K/symbol=HII
+	s3a://russel-data-test/tradesDAY1K/symbol=CNX
+	s3a://russel-data-test/tradesDAY1K/symbol=DUK
+	s3a://russel-data-test/tradesDAY1K/symbol=CZR
+	s3a://russel-data-test/tradesDAY1K/symbol=LH
+	s3a://russel-data-test/tradesDAY1K/symbol=RL
+	s3a://russel-data-test/tradesDAY1K/symbol=COLD
+	s3a://russel-data-test/tradesDAY1K/symbol=VMC
+	s3a://russel-data-test/tradesDAY1K/symbol=HAS
+	s3a://russel-data-test/tradesDAY1K/symbol=ISRG
+	s3a://russel-data-test/tradesDAY1K/symbol=TDY
+	s3a://russel-data-test/tradesDAY1K/symbol=LSTR
+	s3a://russel-data-test/tradesDAY1K/symbol=WCC
+	s3a://russel-data-test/tradesDAY1K/symbol=CFLT
+	s3a://russel-data-test/tradesDAY1K/symbol=MRNA
+	s3a://russel-data-test/tradesDAY1K/symbol=GE
+	s3a://russel-data-test/tradesDAY1K/symbol=KD
+	s3a://russel-data-test/tradesDAY1K/symbol=SLM
+	s3a://russel-data-test/tradesDAY1K/symbol=NSC
+	s3a://russel-data-test/tradesDAY1K/symbol=PAG
+	s3a://russel-data-test/tradesDAY1K/symbol=ATO
+	s3a://russel-data-test/tradesDAY1K/symbol=GEHC
+	s3a://russel-data-test/tradesDAY1K/symbol=LYB
+	s3a://russel-data-test/tradesDAY1K/symbol=LEN
+	s3a://russel-data-test/tradesDAY1K/symbol=RGA
+	s3a://russel-data-test/tradesDAY1K/symbol=HWM
+	s3a://russel-data-test/tradesDAY1K/symbol=ATUS
+	s3a://russel-data-test/tradesDAY1K/symbol=LHX
+	s3a://russel-data-test/tradesDAY1K/symbol=INVH
+	s3a://russel-data-test/tradesDAY1K/symbol=CNC
+	s3a://russel-data-test/tradesDAY1K/symbol=NDSN
+	s3a://russel-data-test/tradesDAY1K/symbol=USM
+	s3a://russel-data-test/tradesDAY1K/symbol=USFD
+	s3a://russel-data-test/tradesDAY1K/symbol=ACHC
+	s3a://russel-data-test/tradesDAY1K/symbol=NET
+	s3a://russel-data-test/tradesDAY1K/symbol=DELL
+	s3a://russel-data-test/tradesDAY1K/symbol=AME
+	s3a://russel-data-test/tradesDAY1K/symbol=WHR
+	s3a://russel-data-test/tradesDAY1K/symbol=ZG
+	s3a://russel-data-test/tradesDAY1K/symbol=OLED
+	s3a://russel-data-test/tradesDAY1K/symbol=BRO
+	s3a://russel-data-test/tradesDAY1K/symbol=UPS
+	s3a://russel-data-test/tradesDAY1K/symbol=SHLS
+	s3a://russel-data-test/tradesDAY1K/symbol=CMA
+	s3a://russel-data-test/tradesDAY1K/symbol=VSCO
+	s3a://russel-data-test/tradesDAY1K/symbol=LITE
+	s3a://russel-data-test/tradesDAY1K/symbol=ABNB
+	s3a://russel-data-test/tradesDAY1K/symbol=AOS
+	s3a://russel-data-test/tradesDAY1K/symbol=EVR
+	s3a://russel-data-test/tradesDAY1K/symbol=EXEL
+	s3a://russel-data-test/tradesDAY1K/symbol=WSO
+	s3a://russel-data-test/tradesDAY1K/symbol=ZBRA
+	s3a://russel-data-test/tradesDAY1K/symbol=FCN
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV
+	s3a://russel-data-test/tradesDAY1K/symbol=ACN
+	s3a://russel-data-test/tradesDAY1K/symbol=SYY
+	s3a://russel-data-test/tradesDAY1K/symbol=URBN
+	s3a://russel-data-test/tradesDAY1K/symbol=DVN
+	s3a://russel-data-test/tradesDAY1K/symbol=COIN
+	s3a://russel-data-test/tradesDAY1K/symbol=MHK
+	s3a://russel-data-test/tradesDAY1K/symbol=EXC
+	s3a://russel-data-test/tradesDAY1K/symbol=TEX
+	s3a://russel-data-test/tradesDAY1K/symbol=RBC
+	s3a://russel-data-test/tradesDAY1K/symbol=BBWI
+	s3a://russel-data-test/tradesDAY1K/symbol=COLM
+	s3a://russel-data-test/tradesDAY1K/symbol=MTD
+	s3a://russel-data-test/tradesDAY1K/symbol=TECH
+	s3a://russel-data-test/tradesDAY1K/symbol=RIVN
+	s3a://russel-data-test/tradesDAY1K/symbol=GFS
+	s3a://russel-data-test/tradesDAY1K/symbol=PPC
+	s3a://russel-data-test/tradesDAY1K/symbol=NFLX
+	s3a://russel-data-test/tradesDAY1K/symbol=CHDN
+	s3a://russel-data-test/tradesDAY1K/symbol=HAYW
+	s3a://russel-data-test/tradesDAY1K/symbol=DIS
+	s3a://russel-data-test/tradesDAY1K/symbol=PNR
+	s3a://russel-data-test/tradesDAY1K/symbol=MASI
+	s3a://russel-data-test/tradesDAY1K/symbol=KAR
+	s3a://russel-data-test/tradesDAY1K/symbol=EXPE
+	s3a://russel-data-test/tradesDAY1K/symbol=MOH
+	s3a://russel-data-test/tradesDAY1K/symbol=QDEL
+	s3a://russel-data-test/tradesDAY1K/symbol=LUMN
+	s3a://russel-data-test/tradesDAY1K/symbol=ED
+	s3a://russel-data-test/tradesDAY1K/symbol=UDR
+	s3a://russel-data-test/tradesDAY1K/symbol=AYI
+	s3a://russel-data-test/tradesDAY1K/symbol=PLTR
+	s3a://russel-data-test/tradesDAY1K/symbol=WPC
+	s3a://russel-data-test/tradesDAY1K/symbol=GDDY
+	s3a://russel-data-test/tradesDAY1K/symbol=GPK
+	s3a://russel-data-test/tradesDAY1K/symbol=RNG
+	s3a://russel-data-test/tradesDAY1K/symbol=AMG
+	s3a://russel-data-test/tradesDAY1K/symbol=TFX
+	s3a://russel-data-test/tradesDAY1K/symbol=MSA
+	s3a://russel-data-test/tradesDAY1K/symbol=AGCO
+	s3a://russel-data-test/tradesDAY1K/symbol=KEX
+	s3a://russel-data-test/tradesDAY1K/symbol=UNH
+	s3a://russel-data-test/tradesDAY1K/symbol=COP
+	s3a://russel-data-test/tradesDAY1K/symbol=SOFI
+	s3a://russel-data-test/tradesDAY1K/symbol=EXPD
+	s3a://russel-data-test/tradesDAY1K/symbol=ELV
+	s3a://russel-data-test/tradesDAY1K/symbol=SBAC
+	s3a://russel-data-test/tradesDAY1K/symbol=LW
+	s3a://russel-data-test/tradesDAY1K/symbol=MS
+	s3a://russel-data-test/tradesDAY1K/symbol=EAF
+	s3a://russel-data-test/tradesDAY1K/symbol=LULU
+	s3a://russel-data-test/tradesDAY1K/symbol=MIDD
+	s3a://russel-data-test/tradesDAY1K/symbol=RGLD
+	s3a://russel-data-test/tradesDAY1K/symbol=RS
+	s3a://russel-data-test/tradesDAY1K/symbol=DASH
+	s3a://russel-data-test/tradesDAY1K/symbol=CNK
+	s3a://russel-data-test/tradesDAY1K/symbol=SATS
+	s3a://russel-data-test/tradesDAY1K/symbol=A
+	s3a://russel-data-test/tradesDAY1K/symbol=SPCE
+	s3a://russel-data-test/tradesDAY1K/symbol=WAL
+	s3a://russel-data-test/tradesDAY1K/symbol=ICE
+	s3a://russel-data-test/tradesDAY1K/symbol=HPQ
+	s3a://russel-data-test/tradesDAY1K/symbol=AIZ
+	s3a://russel-data-test/tradesDAY1K/symbol=VAC
+	s3a://russel-data-test/tradesDAY1K/symbol=COF
+	s3a://russel-data-test/tradesDAY1K/symbol=CAR
+	s3a://russel-data-test/tradesDAY1K/symbol=HR
+	s3a://russel-data-test/tradesDAY1K/symbol=PPL
+	s3a://russel-data-test/tradesDAY1K/symbol=TPL
+	s3a://russel-data-test/tradesDAY1K/symbol=NWS
+	s3a://russel-data-test/tradesDAY1K/symbol=UAL
+	s3a://russel-data-test/tradesDAY1K/symbol=MKC
+	s3a://russel-data-test/tradesDAY1K/symbol=TRGP
+	s3a://russel-data-test/tradesDAY1K/symbol=FIVN
+	s3a://russel-data-test/tradesDAY1K/symbol=HP
+	s3a://russel-data-test/tradesDAY1K/symbol=BILL
+	s3a://russel-data-test/tradesDAY1K/symbol=BLDR
+	s3a://russel-data-test/tradesDAY1K/symbol=OTIS
+	s3a://russel-data-test/tradesDAY1K/symbol=YETI
+	s3a://russel-data-test/tradesDAY1K/symbol=ARES
+	s3a://russel-data-test/tradesDAY1K/symbol=JPM
+	s3a://russel-data-test/tradesDAY1K/symbol=WEC
+	s3a://russel-data-test/tradesDAY1K/symbol=CPT
+	s3a://russel-data-test/tradesDAY1K/symbol=FNF
+	s3a://russel-data-test/tradesDAY1K/symbol=SKX
+	s3a://russel-data-test/tradesDAY1K/symbol=ONL
+	s3a://russel-data-test/tradesDAY1K/symbol=AIG
+	s3a://russel-data-test/tradesDAY1K/symbol=AN
+	s3a://russel-data-test/tradesDAY1K/symbol=SABR
+	s3a://russel-data-test/tradesDAY1K/symbol=EQR
+	s3a://russel-data-test/tradesDAY1K/symbol=ROL
+	s3a://russel-data-test/tradesDAY1K/symbol=PYPL
+	s3a://russel-data-test/tradesDAY1K/symbol=PHM
+	s3a://russel-data-test/tradesDAY1K/symbol=ALSN
+	s3a://russel-data-test/tradesDAY1K/symbol=F
+	s3a://russel-data-test/tradesDAY1K/symbol=GS
+	s3a://russel-data-test/tradesDAY1K/symbol=OGN
+	s3a://russel-data-test/tradesDAY1K/symbol=EXP
+	s3a://russel-data-test/tradesDAY1K/symbol=PATH
+	s3a://russel-data-test/tradesDAY1K/symbol=GXO
+	s3a://russel-data-test/tradesDAY1K/symbol=MCO
+	s3a://russel-data-test/tradesDAY1K/symbol=GWRE
+	s3a://russel-data-test/tradesDAY1K/symbol=ALLE
+	s3a://russel-data-test/tradesDAY1K/symbol=AEE
+	s3a://russel-data-test/tradesDAY1K/symbol=TW
+	s3a://russel-data-test/tradesDAY1K/symbol=OVV
+	s3a://russel-data-test/tradesDAY1K/symbol=TRV
+	s3a://russel-data-test/tradesDAY1K/symbol=SEE
+	s3a://russel-data-test/tradesDAY1K/symbol=RKT
+	s3a://russel-data-test/tradesDAY1K/symbol=HLF
+	s3a://russel-data-test/tradesDAY1K/symbol=FCX
+	s3a://russel-data-test/tradesDAY1K/symbol=AWK
+	s3a://russel-data-test/tradesDAY1K/symbol=TNDM
+	s3a://russel-data-test/tradesDAY1K/symbol=TREX
+	s3a://russel-data-test/tradesDAY1K/symbol=EQH
+	s3a://russel-data-test/tradesDAY1K/symbol=ATR
+	s3a://russel-data-test/tradesDAY1K/symbol=SPGI
+	s3a://russel-data-test/tradesDAY1K/symbol=AGIO
+	s3a://russel-data-test/tradesDAY1K/symbol=GL
+	s3a://russel-data-test/tradesDAY1K/symbol=FAST
+	s3a://russel-data-test/tradesDAY1K/symbol=CTAS
+	s3a://russel-data-test/tradesDAY1K/symbol=ARMK
+	s3a://russel-data-test/tradesDAY1K/symbol=WRB
+	s3a://russel-data-test/tradesDAY1K/symbol=OHI
+	s3a://russel-data-test/tradesDAY1K/symbol=HOG
+	s3a://russel-data-test/tradesDAY1K/symbol=FRPT
+	s3a://russel-data-test/tradesDAY1K/symbol=CFG
+	s3a://russel-data-test/tradesDAY1K/symbol=CEG
+	s3a://russel-data-test/tradesDAY1K/symbol=NTRA
+	s3a://russel-data-test/tradesDAY1K/symbol=MPC
+	s3a://russel-data-test/tradesDAY1K/symbol=BMRN
+	s3a://russel-data-test/tradesDAY1K/symbol=WY
+	s3a://russel-data-test/tradesDAY1K/symbol=ROKU
+	s3a://russel-data-test/tradesDAY1K/symbol=OUT
+	s3a://russel-data-test/tradesDAY1K/symbol=CW
+	s3a://russel-data-test/tradesDAY1K/symbol=IQV
+	s3a://russel-data-test/tradesDAY1K/symbol=PFE
+	s3a://russel-data-test/tradesDAY1K/symbol=IAC
+	s3a://russel-data-test/tradesDAY1K/symbol=RRX
+	s3a://russel-data-test/tradesDAY1K/symbol=FANG
+	s3a://russel-data-test/tradesDAY1K/symbol=RYN
+	s3a://russel-data-test/tradesDAY1K/symbol=INFA
+	s3a://russel-data-test/tradesDAY1K/symbol=MET
+	s3a://russel-data-test/tradesDAY1K/symbol=NOC
+	s3a://russel-data-test/tradesDAY1K/symbol=POOL
+	s3a://russel-data-test/tradesDAY1K/symbol=WMB
+	s3a://russel-data-test/tradesDAY1K/symbol=APP
+	s3a://russel-data-test/tradesDAY1K/symbol=RGEN
+	s3a://russel-data-test/tradesDAY1K/symbol=BRX
+	s3a://russel-data-test/tradesDAY1K/symbol=SYK
+	s3a://russel-data-test/tradesDAY1K/symbol=CDW
+	s3a://russel-data-test/tradesDAY1K/symbol=ADBE
+	s3a://russel-data-test/tradesDAY1K/symbol=FITB
+	s3a://russel-data-test/tradesDAY1K/symbol=LOPE
+	s3a://russel-data-test/tradesDAY1K/symbol=CL
+	s3a://russel-data-test/tradesDAY1K/symbol=ADM
+	s3a://russel-data-test/tradesDAY1K/symbol=CIM
+	s3a://russel-data-test/tradesDAY1K/symbol=ACI
+	s3a://russel-data-test/tradesDAY1K/symbol=HEI
+	s3a://russel-data-test/tradesDAY1K/symbol=PEN
+	s3a://russel-data-test/tradesDAY1K/symbol=MCD
+	s3a://russel-data-test/tradesDAY1K/symbol=GPC
+	s3a://russel-data-test/tradesDAY1K/symbol=IONS
+	s3a://russel-data-test/tradesDAY1K/symbol=AM
+	s3a://russel-data-test/tradesDAY1K/symbol=LOW
+	s3a://russel-data-test/tradesDAY1K/symbol=SWK
+	s3a://russel-data-test/tradesDAY1K/symbol=EMR
+	s3a://russel-data-test/tradesDAY1K/symbol=MRK
+	s3a://russel-data-test/tradesDAY1K/symbol=CAT
+	s3a://russel-data-test/tradesDAY1K/symbol=EHAB
+	s3a://russel-data-test/tradesDAY1K/symbol=EHC
+	s3a://russel-data-test/tradesDAY1K/symbol=BOKF
+	s3a://russel-data-test/tradesDAY1K/symbol=O
+	s3a://russel-data-test/tradesDAY1K/symbol=NWL
+	s3a://russel-data-test/tradesDAY1K/symbol=FIGS
+	s3a://russel-data-test/tradesDAY1K/symbol=TXN
+	s3a://russel-data-test/tradesDAY1K/symbol=UPST
+	s3a://russel-data-test/tradesDAY1K/symbol=SITC
+	s3a://russel-data-test/tradesDAY1K/symbol=AVGO
+	s3a://russel-data-test/tradesDAY1K/symbol=CUBE
+	s3a://russel-data-test/tradesDAY1K/symbol=MAN
+	s3a://russel-data-test/tradesDAY1K/symbol=HRL
+	s3a://russel-data-test/tradesDAY1K/symbol=MNST
+	s3a://russel-data-test/tradesDAY1K/symbol=THG
+	s3a://russel-data-test/tradesDAY1K/symbol=OSK
+	s3a://russel-data-test/tradesDAY1K/symbol=BAH
+	s3a://russel-data-test/tradesDAY1K/symbol=ICUI
+	s3a://russel-data-test/tradesDAY1K/symbol=LFUS
+	s3a://russel-data-test/tradesDAY1K/symbol=CLX
+	s3a://russel-data-test/tradesDAY1K/symbol=UWMC
+	s3a://russel-data-test/tradesDAY1K/symbol=CSCO
+	s3a://russel-data-test/tradesDAY1K/symbol=PBF
+	s3a://russel-data-test/tradesDAY1K/symbol=K
+	s3a://russel-data-test/tradesDAY1K/symbol=CNA
+	s3a://russel-data-test/tradesDAY1K/symbol=CIEN
+	s3a://russel-data-test/tradesDAY1K/symbol=GME
+	s3a://russel-data-test/tradesDAY1K/symbol=ORCL
+	s3a://russel-data-test/tradesDAY1K/symbol=PAYX
+	s3a://russel-data-test/tradesDAY1K/symbol=NUE
+	s3a://russel-data-test/tradesDAY1K/symbol=BHF
+	s3a://russel-data-test/tradesDAY1K/symbol=SYF
+	s3a://russel-data-test/tradesDAY1K/symbol=KMB
+	s3a://russel-data-test/tradesDAY1K/symbol=CACC
+	s3a://russel-data-test/tradesDAY1K/symbol=MU
+	s3a://russel-data-test/tradesDAY1K/symbol=CHD
+	s3a://russel-data-test/tradesDAY1K/symbol=ARE
+	s3a://russel-data-test/tradesDAY1K/symbol=ESTC
+	s3a://russel-data-test/tradesDAY1K/symbol=CAH
+	s3a://russel-data-test/tradesDAY1K/symbol=WIX
+	s3a://russel-data-test/tradesDAY1K/symbol=DG
+	s3a://russel-data-test/tradesDAY1K/symbol=NTNX
+	s3a://russel-data-test/tradesDAY1K/symbol=TRMB
+	s3a://russel-data-test/tradesDAY1K/symbol=JNJ
+	s3a://russel-data-test/tradesDAY1K/symbol=NBIX
+	s3a://russel-data-test/tradesDAY1K/symbol=MRVL
+	s3a://russel-data-test/tradesDAY1K/symbol=STT
+	s3a://russel-data-test/tradesDAY1K/symbol=JBL
+	s3a://russel-data-test/tradesDAY1K/symbol=HST
+	s3a://russel-data-test/tradesDAY1K/symbol=V
+	s3a://russel-data-test/tradesDAY1K/symbol=WSM
+	s3a://russel-data-test/tradesDAY1K/symbol=PODD
+	s3a://russel-data-test/tradesDAY1K/symbol=URI
+	s3a://russel-data-test/tradesDAY1K/symbol=CLVT
+	s3a://russel-data-test/tradesDAY1K/symbol=ACGL
+	s3a://russel-data-test/tradesDAY1K/symbol=IP
+	s3a://russel-data-test/tradesDAY1K/symbol=DCI
+	s3a://russel-data-test/tradesDAY1K/symbol=VVV
+	s3a://russel-data-test/tradesDAY1K/symbol=UNP
+	s3a://russel-data-test/tradesDAY1K/symbol=PH
+	s3a://russel-data-test/tradesDAY1K/symbol=LKQ
+	s3a://russel-data-test/tradesDAY1K/symbol=AXP
+	s3a://russel-data-test/tradesDAY1K/symbol=COTY
+	s3a://russel-data-test/tradesDAY1K/symbol=MSM
+	s3a://russel-data-test/tradesDAY1K/symbol=OWL
+	s3a://russel-data-test/tradesDAY1K/symbol=WFC
+	s3a://russel-data-test/tradesDAY1K/symbol=EMN
+	s3a://russel-data-test/tradesDAY1K/symbol=LNC
+	s3a://russel-data-test/tradesDAY1K/symbol=BWXT
+	s3a://russel-data-test/tradesDAY1K/symbol=KMPR
+	s3a://russel-data-test/tradesDAY1K/symbol=GLW
+	s3a://russel-data-test/tradesDAY1K/symbol=PGRE
+	s3a://russel-data-test/tradesDAY1K/symbol=MO
+	s3a://russel-data-test/tradesDAY1K/symbol=GLOB
+	s3a://russel-data-test/tradesDAY1K/symbol=DXCM
+	s3a://russel-data-test/tradesDAY1K/symbol=WTW
+	s3a://russel-data-test/tradesDAY1K/symbol=EXAS
+	s3a://russel-data-test/tradesDAY1K/symbol=NKE
+	s3a://russel-data-test/tradesDAY1K/symbol=SPOT
+	s3a://russel-data-test/tradesDAY1K/symbol=VNO
+	s3a://russel-data-test/tradesDAY1K/symbol=WM
+	s3a://russel-data-test/tradesDAY1K/symbol=MBC
+	s3a://russel-data-test/tradesDAY1K/symbol=TPR
+	s3a://russel-data-test/tradesDAY1K/symbol=BKU
+	s3a://russel-data-test/tradesDAY1K/symbol=PSTG
+	s3a://russel-data-test/tradesDAY1K/symbol=FLO
+	s3a://russel-data-test/tradesDAY1K/symbol=WTM
+	s3a://russel-data-test/tradesDAY1K/symbol=KOS
+	s3a://russel-data-test/tradesDAY1K/symbol=MFA
+	s3a://russel-data-test/tradesDAY1K/symbol=AKAM
+	s3a://russel-data-test/tradesDAY1K/symbol=JBHT
+	s3a://russel-data-test/tradesDAY1K/symbol=QCOM
+	s3a://russel-data-test/tradesDAY1K/symbol=PCAR
+	s3a://russel-data-test/tradesDAY1K/symbol=SNV
+	s3a://russel-data-test/tradesDAY1K/symbol=LECO
+	s3a://russel-data-test/tradesDAY1K/symbol=NVST
+	s3a://russel-data-test/tradesDAY1K/symbol=GWW
+	s3a://russel-data-test/tradesDAY1K/symbol=HSY
+	s3a://russel-data-test/tradesDAY1K/symbol=EXR
+	s3a://russel-data-test/tradesDAY1K/symbol=ESI
+	s3a://russel-data-test/tradesDAY1K/symbol=GD
+	s3a://russel-data-test/tradesDAY1K/symbol=VC
+	s3a://russel-data-test/tradesDAY1K/symbol=UTHR
+	s3a://russel-data-test/tradesDAY1K/symbol=STLD
+	s3a://russel-data-test/tradesDAY1K/symbol=TDG
+	s3a://russel-data-test/tradesDAY1K/symbol=GGG
+	s3a://russel-data-test/tradesDAY1K/symbol=OLLI
+	s3a://russel-data-test/tradesDAY1K/symbol=AEP
+	s3a://russel-data-test/tradesDAY1K/symbol=UHAL
+	s3a://russel-data-test/tradesDAY1K/symbol=PLD
+	s3a://russel-data-test/tradesDAY1K/symbol=EPR
+	s3a://russel-data-test/tradesDAY1K/symbol=UI
+	s3a://russel-data-test/tradesDAY1K/symbol=LYV
+	s3a://russel-data-test/tradesDAY1K/symbol=PARAA
+	s3a://russel-data-test/tradesDAY1K/symbol=MA
+	s3a://russel-data-test/tradesDAY1K/symbol=UNM
+	s3a://russel-data-test/tradesDAY1K/symbol=ULTA
+	s3a://russel-data-test/tradesDAY1K/symbol=CHH
+	s3a://russel-data-test/tradesDAY1K/symbol=MCY
+	s3a://russel-data-test/tradesDAY1K/symbol=MRCY
+	s3a://russel-data-test/tradesDAY1K/symbol=NVAX
+	s3a://russel-data-test/tradesDAY1K/symbol=SLGN
+	s3a://russel-data-test/tradesDAY1K/symbol=SVC
+	s3a://russel-data-test/tradesDAY1K/symbol=S
+	s3a://russel-data-test/tradesDAY1K/symbol=TTWO
+	s3a://russel-data-test/tradesDAY1K/symbol=AFG
+	s3a://russel-data-test/tradesDAY1K/symbol=AMBP
+	s3a://russel-data-test/tradesDAY1K/symbol=EBAY
+	s3a://russel-data-test/tradesDAY1K/symbol=BIO
+	s3a://russel-data-test/tradesDAY1K/symbol=FHN
+	s3a://russel-data-test/tradesDAY1K/symbol=TSLA
+	s3a://russel-data-test/tradesDAY1K/symbol=DNB
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL
+	s3a://russel-data-test/tradesDAY1K/symbol=ALB
+	s3a://russel-data-test/tradesDAY1K/symbol=ADSK
+	s3a://russel-data-test/tradesDAY1K/symbol=GTES
+	s3a://russel-data-test/tradesDAY1K/symbol=CBOE
+	s3a://russel-data-test/tradesDAY1K/symbol=RTX
+	s3a://russel-data-test/tradesDAY1K/symbol=ESS
+	s3a://russel-data-test/tradesDAY1K/symbol=ZION
+	s3a://russel-data-test/tradesDAY1K/symbol=SLG
+	s3a://russel-data-test/tradesDAY1K/symbol=TCBI
+	s3a://russel-data-test/tradesDAY1K/symbol=NRG
+	s3a://russel-data-test/tradesDAY1K/symbol=DGX
+	s3a://russel-data-test/tradesDAY1K/symbol=AGNC
+	s3a://russel-data-test/tradesDAY1K/symbol=ALGN
+	s3a://russel-data-test/tradesDAY1K/symbol=NFG
+	s3a://russel-data-test/tradesDAY1K/symbol=PK
+	s3a://russel-data-test/tradesDAY1K/symbol=BOH
+	s3a://russel-data-test/tradesDAY1K/symbol=LBRDK
+	s3a://russel-data-test/tradesDAY1K/symbol=PEGA
+	s3a://russel-data-test/tradesDAY1K/symbol=FYBR
+	s3a://russel-data-test/tradesDAY1K/symbol=THC
+	s3a://russel-data-test/tradesDAY1K/symbol=AXS
+	s3a://russel-data-test/tradesDAY1K/symbol=ARW
+	s3a://russel-data-test/tradesDAY1K/symbol=FR
+	s3a://russel-data-test/tradesDAY1K/symbol=SBUX
+	s3a://russel-data-test/tradesDAY1K/symbol=PCOR
+	s3a://russel-data-test/tradesDAY1K/symbol=WTFC
+	s3a://russel-data-test/tradesDAY1K/symbol=SAIC
+	s3a://russel-data-test/tradesDAY1K/symbol=RNR
+	s3a://russel-data-test/tradesDAY1K/symbol=MKL
+	s3a://russel-data-test/tradesDAY1K/symbol=RRC
+	s3a://russel-data-test/tradesDAY1K/symbol=PFGC
+	s3a://russel-data-test/tradesDAY1K/symbol=GHC
+	s3a://russel-data-test/tradesDAY1K/symbol=MSFT
+	s3a://russel-data-test/tradesDAY1K/symbol=WST
+	s3a://russel-data-test/tradesDAY1K/symbol=BXP
+	s3a://russel-data-test/tradesDAY1K/symbol=HRB
+	s3a://russel-data-test/tradesDAY1K/symbol=XOM
+	s3a://russel-data-test/tradesDAY1K/symbol=CLH
+	s3a://russel-data-test/tradesDAY1K/symbol=CNM
+	s3a://russel-data-test/tradesDAY1K/symbol=VNT
+	s3a://russel-data-test/tradesDAY1K/symbol=SLVM
+	s3a://russel-data-test/tradesDAY1K/symbol=AMCR
+	s3a://russel-data-test/tradesDAY1K/symbol=IT
+	s3a://russel-data-test/tradesDAY1K/symbol=CSGP
+	s3a://russel-data-test/tradesDAY1K/symbol=MDU
+	s3a://russel-data-test/tradesDAY1K/symbol=GPN
+	s3a://russel-data-test/tradesDAY1K/symbol=CBSH
+	s3a://russel-data-test/tradesDAY1K/symbol=CG
+	s3a://russel-data-test/tradesDAY1K/symbol=AES
+	s3a://russel-data-test/tradesDAY1K/symbol=SEB
+	s3a://russel-data-test/tradesDAY1K/symbol=ELAN
+	s3a://russel-data-test/tradesDAY1K/symbol=TOST
+	s3a://russel-data-test/tradesDAY1K/symbol=GMED
+	s3a://russel-data-test/tradesDAY1K/symbol=CRUS
+	s3a://russel-data-test/tradesDAY1K/symbol=DPZ
+	s3a://russel-data-test/tradesDAY1K/symbol=ENR
+	s3a://russel-data-test/tradesDAY1K/symbol=ORLY
+	s3a://russel-data-test/tradesDAY1K/symbol=SRE
+	s3a://russel-data-test/tradesDAY1K/symbol=VTRS
+	s3a://russel-data-test/tradesDAY1K/symbol=RARE
+	s3a://russel-data-test/tradesDAY1K/symbol=PEG
+	s3a://russel-data-test/tradesDAY1K/symbol=GOOGL
+	s3a://russel-data-test/tradesDAY1K/symbol=STWD
+	s3a://russel-data-test/tradesDAY1K/symbol=SSNC
+	s3a://russel-data-test/tradesDAY1K/symbol=GRMN
+	s3a://russel-data-test/tradesDAY1K/symbol=VST
+	s3a://russel-data-test/tradesDAY1K/symbol=BAX
+	s3a://russel-data-test/tradesDAY1K/symbol=PENN
+	s3a://russel-data-test/tradesDAY1K/symbol=TDC
+	s3a://russel-data-test/tradesDAY1K/symbol=SO
+	s3a://russel-data-test/tradesDAY1K/symbol=MRVI
+	s3a://russel-data-test/tradesDAY1K/symbol=VIRT
+	s3a://russel-data-test/tradesDAY1K/symbol=RUN
+	s3a://russel-data-test/tradesDAY1K/symbol=VRSK
+	s3a://russel-data-test/tradesDAY1K/symbol=TXG
+	s3a://russel-data-test/tradesDAY1K/symbol=ENPH
+	s3a://russel-data-test/tradesDAY1K/symbol=INTU
+	s3a://russel-data-test/tradesDAY1K/symbol=FFIV
+	s3a://russel-data-test/tradesDAY1K/symbol=META
+	s3a://russel-data-test/tradesDAY1K/symbol=VMEO
+	s3a://russel-data-test/tradesDAY1K/symbol=HGV
+	s3a://russel-data-test/tradesDAY1K/symbol=AVY
+	s3a://russel-data-test/tradesDAY1K/symbol=RXO
+	s3a://russel-data-test/tradesDAY1K/symbol=IFF
+	s3a://russel-data-test/tradesDAY1K/symbol=CTRA
+	s3a://russel-data-test/tradesDAY1K/symbol=WTRG
+	s3a://russel-data-test/tradesDAY1K/symbol=TROW
+	s3a://russel-data-test/tradesDAY1K/symbol=WBS
+	s3a://russel-data-test/tradesDAY1K/symbol=HOOD
+	s3a://russel-data-test/tradesDAY1K/symbol=KBR
+	s3a://russel-data-test/tradesDAY1K/symbol=TGT
+	s3a://russel-data-test/tradesDAY1K/symbol=AFRM
+	s3a://russel-data-test/tradesDAY1K/symbol=EW
+	s3a://russel-data-test/tradesDAY1K/symbol=WMS
+	s3a://russel-data-test/tradesDAY1K/symbol=DKS
+	s3a://russel-data-test/tradesDAY1K/symbol=AVTR
+	s3a://russel-data-test/tradesDAY1K/symbol=MTCH
+	s3a://russel-data-test/tradesDAY1K/symbol=IRM
+	s3a://russel-data-test/tradesDAY1K/symbol=EFX
+	s3a://russel-data-test/tradesDAY1K/symbol=CUZ
+	s3a://russel-data-test/tradesDAY1K/symbol=UA
+	s3a://russel-data-test/tradesDAY1K/symbol=PII
+	s3a://russel-data-test/tradesDAY1K/symbol=VZ
+	s3a://russel-data-test/tradesDAY1K/symbol=NI
+	s3a://russel-data-test/tradesDAY1K/symbol=KDP
+	s3a://russel-data-test/tradesDAY1K/symbol=EEFT
+	s3a://russel-data-test/tradesDAY1K/symbol=SCCO
+	s3a://russel-data-test/tradesDAY1K/symbol=SHW
+	s3a://russel-data-test/tradesDAY1K/symbol=CBT
+	s3a://russel-data-test/tradesDAY1K/symbol=AGL
+	s3a://russel-data-test/tradesDAY1K/symbol=QGEN
+	s3a://russel-data-test/tradesDAY1K/symbol=GILD
+	s3a://russel-data-test/tradesDAY1K/symbol=WEX
+	s3a://russel-data-test/tradesDAY1K/symbol=TWO
+	s3a://russel-data-test/tradesDAY1K/symbol=HOLX
+	s3a://russel-data-test/tradesDAY1K/symbol=DH
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2021
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2020
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2021
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP/year=2019
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2019
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2020
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2019
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2020
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=AAPL/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=A/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP/year=2021
+	s3a://russel-data-test/tradesDAY1K/symbol=ABNB/year=2025
+	s3a://russel-data-test/tradesDAY1K/symbol=ABNB/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL/year=2020
+	s3a://russel-data-test/tradesDAY1K/symbol=AAP/year=2020
+	s3a://russel-data-test/tradesDAY1K/symbol=ABNB/year=2024
+	s3a://russel-data-test/tradesDAY1K/symbol=ABNB/year=2022
+	s3a://russel-data-test/tradesDAY1K/symbol=AA/year=2021
+	s3a://russel-data-test/tradesDAY1K/symbol=AAL/year=2023
+	s3a://russel-data-test/tradesDAY1K/symbol=ABBV/year=2020
+	at scala.Predef$.assert(Predef.scala:223)
+	at org.apache.spark.sql.execution.datasources.PartitioningUtils$.resolvePartitions(PartitioningUtils.scala:388)
+	at org.apache.spark.sql.execution.datasources.PartitioningUtils$.parsePartitions(PartitioningUtils.scala:181)
+	at org.apache.spark.sql.execution.datasources.PartitioningUtils$.parsePartitions(PartitioningUtils.scala:110)
+	at org.apache.spark.sql.execution.datasources.PartitioningAwareFileIndex.inferPartitioning(PartitioningAwareFileIndex.scala:201)
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex.partitionSpec(InMemoryFileIndex.scala:75)
+	at org.apache.spark.sql.execution.datasources.PartitioningAwareFileIndex.partitionSchema(PartitioningAwareFileIndex.scala:51)
+	at org.apache.spark.sql.execution.datasources.DataSource.getOrInferFileFormatSchema(DataSource.scala:167)
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:407)
+	at org.apache.spark.sql.DataFrameReader.loadV1Source(DataFrameReader.scala:229)
+	at org.apache.spark.sql.DataFrameReader.$anonfun$load$2(DataFrameReader.scala:211)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.sql.DataFrameReader.load(DataFrameReader.scala:211)
+	at org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:563)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+[2025-12-21 19:20:07] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2025-12-21 19:20:13] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2025-12-21 19:22:02] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2025-12-21 19:22:02] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-21 21:26:16] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2025-12-21 21:26:37] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2025-12-21 21:33:40] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2025-12-21 21:33:40] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-21 22:56:35] [TA/Trades] [Trades] Batch 1 Finished in 4974.2s.
+[2025-12-21 22:56:35] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2025-12-21 23:57:05] [TA/Trades] [Trades] Batch 2 Finished in 3630.3s.
+[2025-12-21 23:57:05] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2025-12-22 00:57:50] [TA/Trades] [Trades] Batch 3 Finished in 3645.2s.
+[2025-12-22 00:57:50] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2025-12-22 01:57:30] [TA/Trades] [Trades] Batch 4 Finished in 3580.3s.
+[2025-12-22 01:57:30] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2025-12-22 02:04:59] [TA/Trades] [Trades] Batch 5 Finished in 448.4s.
+[2025-12-22 02:04:59] [TA/Trades] [Trades] Full Production Rip Complete in 16723.2s.
+[2025-12-22 02:04:59] [TA/Trades] [Export] Starting CSV export by ENTRY YEAR (Spark)...
+[2025-12-22 02:08:36] [TA/Trades] [Export] Found 7 years to export.
+[2025-12-22 02:08:36] [TA/Trades] [Export] Exporting entry_year=2019...
+[2025-12-22 02:13:51] [TA/Trades] [Export] Year 2019 export complete in 315.8s → /opt/work/trades/by_year/2019_2025-12-22_02-08
+[2025-12-22 02:13:51] [TA/Trades] [Export] Exporting entry_year=2020...
+[2025-12-22 02:19:17] [TA/Trades] [Export] Year 2020 export complete in 325.7s → /opt/work/trades/by_year/2020_2025-12-22_02-08
+[2025-12-22 02:19:17] [TA/Trades] [Export] Exporting entry_year=2021...
+[2025-12-22 02:24:30] [TA/Trades] [Export] Year 2021 export complete in 312.9s → /opt/work/trades/by_year/2021_2025-12-22_02-08
+[2025-12-22 02:24:30] [TA/Trades] [Export] Exporting entry_year=2022...
+[2025-12-22 02:30:13] [TA/Trades] [Export] Year 2022 export complete in 343.2s → /opt/work/trades/by_year/2022_2025-12-22_02-08
+[2025-12-22 02:30:13] [TA/Trades] [Export] Exporting entry_year=2023...
+[2025-12-22 02:35:48] [TA/Trades] [Export] CRITICAL ERROR during CSV export: An error occurred while calling o1591.csv.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 70 in stage 185.0 failed 1 times, most recent failure: Lost task 70.0 in stage 185.0 (TID 7376) (54411ff83dcd executor driver): org.apache.hadoop.fs.s3a.AWSClientIOException: re-open s3a://russel-data-test/tradesDAY1K/symbol=IDA/year=2023/strategy=StrategyB/part-00000-549eb4b1-28e0-44b1-b087-04f69df4e2b9.c000.snappy.parquet at 1716 on s3a://russel-data-test/tradesDAY1K/symbol=IDA/year=2023/strategy=StrategyB/part-00000-549eb4b1-28e0-44b1-b087-04f69df4e2b9.c000.snappy.parquet: com.amazonaws.SdkClientException: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at org.apache.hadoop.fs.s3a.S3AUtils.translateException(S3AUtils.java:214)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:119)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.reopen(S3AInputStream.java:216)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lambda$lazySeek$1(S3AInputStream.java:382)
+	at org.apache.hadoop.fs.s3a.Invoker.lambda$maybeRetry$3(Invoker.java:230)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:117)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:356)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:228)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:272)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lazySeek(S3AInputStream.java:374)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.read(S3AInputStream.java:496)
+	at java.base/java.io.DataInputStream.read(DataInputStream.java:149)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFully(DelegatingSeekableInputStream.java:102)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFullyHeapBuffer(DelegatingSeekableInputStream.java:127)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFully(DelegatingSeekableInputStream.java:91)
+	at org.apache.parquet.hadoop.ParquetFileReader.readFooter(ParquetFileReader.java:584)
+	at org.apache.parquet.hadoop.ParquetFileReader.<init>(ParquetFileReader.java:799)
+	at org.apache.parquet.hadoop.ParquetFileReader.open(ParquetFileReader.java:666)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:85)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:71)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:66)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFileFormat.$anonfun$buildReaderWithPartitionValues$2(ParquetFileFormat.scala:213)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.org$apache$spark$sql$execution$datasources$FileScanRDD$$anon$$readCurrentFile(FileScanRDD.scala:217)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:279)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:129)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:593)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:168)
+	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: com.amazonaws.SdkClientException: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.handleRetryableException(AmazonHttpClient.java:1219)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeHelper(AmazonHttpClient.java:1165)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.doExecute(AmazonHttpClient.java:814)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeWithTimer(AmazonHttpClient.java:781)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.execute(AmazonHttpClient.java:755)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.access$500(AmazonHttpClient.java:715)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutionBuilderImpl.execute(AmazonHttpClient.java:697)
+	at com.amazonaws.http.AmazonHttpClient.execute(AmazonHttpClient.java:561)
+	at com.amazonaws.http.AmazonHttpClient.execute(AmazonHttpClient.java:541)
+	at com.amazonaws.services.s3.AmazonS3Client.invoke(AmazonS3Client.java:5456)
+	at com.amazonaws.services.s3.AmazonS3Client.invoke(AmazonS3Client.java:5403)
+	at com.amazonaws.services.s3.AmazonS3Client.getObject(AmazonS3Client.java:1524)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem$InputStreamCallbacksImpl.getObject(S3AFileSystem.java:1549)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lambda$reopen$0(S3AInputStream.java:217)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:117)
+	... 43 more
+Caused by: java.net.UnknownHostException: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:930)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:848)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1386)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1307)
+	at com.amazonaws.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:27)
+	at com.amazonaws.http.DelegatingDnsResolver.resolve(DelegatingDnsResolver.java:38)
+	at com.amazonaws.thirdparty.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+	at com.amazonaws.thirdparty.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at jdk.internal.reflect.GeneratedMethodAccessor56.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at com.amazonaws.http.conn.ClientConnectionManagerFactory$Handler.invoke(ClientConnectionManagerFactory.java:76)
+	at com.amazonaws.http.conn.$Proxy33.connect(Unknown Source)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at com.amazonaws.thirdparty.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at com.amazonaws.thirdparty.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
+	at com.amazonaws.thirdparty.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:56)
+	at com.amazonaws.http.apache.client.impl.SdkHttpClient.execute(SdkHttpClient.java:72)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeOneRequest(AmazonHttpClient.java:1346)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeHelper(AmazonHttpClient.java:1157)
+	... 56 more
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.failJobAndIndependentStages(DAGScheduler.scala:2856)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:2792)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:2791)
+	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:2791)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1247)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1247)
+	at scala.Option.foreach(Option.scala:407)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1247)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3060)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2994)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2983)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:49)
+Caused by: org.apache.hadoop.fs.s3a.AWSClientIOException: re-open s3a://russel-data-test/tradesDAY1K/symbol=IDA/year=2023/strategy=StrategyB/part-00000-549eb4b1-28e0-44b1-b087-04f69df4e2b9.c000.snappy.parquet at 1716 on s3a://russel-data-test/tradesDAY1K/symbol=IDA/year=2023/strategy=StrategyB/part-00000-549eb4b1-28e0-44b1-b087-04f69df4e2b9.c000.snappy.parquet: com.amazonaws.SdkClientException: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at org.apache.hadoop.fs.s3a.S3AUtils.translateException(S3AUtils.java:214)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:119)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.reopen(S3AInputStream.java:216)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lambda$lazySeek$1(S3AInputStream.java:382)
+	at org.apache.hadoop.fs.s3a.Invoker.lambda$maybeRetry$3(Invoker.java:230)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:117)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:356)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:228)
+	at org.apache.hadoop.fs.s3a.Invoker.maybeRetry(Invoker.java:272)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lazySeek(S3AInputStream.java:374)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.read(S3AInputStream.java:496)
+	at java.base/java.io.DataInputStream.read(DataInputStream.java:149)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFully(DelegatingSeekableInputStream.java:102)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFullyHeapBuffer(DelegatingSeekableInputStream.java:127)
+	at org.apache.parquet.io.DelegatingSeekableInputStream.readFully(DelegatingSeekableInputStream.java:91)
+	at org.apache.parquet.hadoop.ParquetFileReader.readFooter(ParquetFileReader.java:584)
+	at org.apache.parquet.hadoop.ParquetFileReader.<init>(ParquetFileReader.java:799)
+	at org.apache.parquet.hadoop.ParquetFileReader.open(ParquetFileReader.java:666)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:85)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:71)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFooterReader.readFooter(ParquetFooterReader.java:66)
+	at org.apache.spark.sql.execution.datasources.parquet.ParquetFileFormat.$anonfun$buildReaderWithPartitionValues$2(ParquetFileFormat.scala:213)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.org$apache$spark$sql$execution$datasources$FileScanRDD$$anon$$readCurrentFile(FileScanRDD.scala:217)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.nextIterator(FileScanRDD.scala:279)
+	at org.apache.spark.sql.execution.datasources.FileScanRDD$$anon$1.hasNext(FileScanRDD.scala:129)
+	at org.apache.spark.sql.execution.FileSourceScanExec$$anon$1.hasNext(DataSourceScanExec.scala:593)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.columnartorow_nextBatch_0$(Unknown Source)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.shuffle.sort.BypassMergeSortShuffleWriter.write(BypassMergeSortShuffleWriter.java:168)
+	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: com.amazonaws.SdkClientException: Unable to execute HTTP request: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.handleRetryableException(AmazonHttpClient.java:1219)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeHelper(AmazonHttpClient.java:1165)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.doExecute(AmazonHttpClient.java:814)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeWithTimer(AmazonHttpClient.java:781)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.execute(AmazonHttpClient.java:755)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.access$500(AmazonHttpClient.java:715)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutionBuilderImpl.execute(AmazonHttpClient.java:697)
+	at com.amazonaws.http.AmazonHttpClient.execute(AmazonHttpClient.java:561)
+	at com.amazonaws.http.AmazonHttpClient.execute(AmazonHttpClient.java:541)
+	at com.amazonaws.services.s3.AmazonS3Client.invoke(AmazonS3Client.java:5456)
+	at com.amazonaws.services.s3.AmazonS3Client.invoke(AmazonS3Client.java:5403)
+	at com.amazonaws.services.s3.AmazonS3Client.getObject(AmazonS3Client.java:1524)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem$InputStreamCallbacksImpl.getObject(S3AFileSystem.java:1549)
+	at org.apache.hadoop.fs.s3a.S3AInputStream.lambda$reopen$0(S3AInputStream.java:217)
+	at org.apache.hadoop.fs.s3a.Invoker.once(Invoker.java:117)
+	... 43 more
+Caused by: java.net.UnknownHostException: russel-data-test.s3.us-east-2.amazonaws.com: Name or service not known
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:930)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:848)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1386)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1307)
+	at com.amazonaws.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:27)
+	at com.amazonaws.http.DelegatingDnsResolver.resolve(DelegatingDnsResolver.java:38)
+	at com.amazonaws.thirdparty.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+	at com.amazonaws.thirdparty.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at jdk.internal.reflect.GeneratedMethodAccessor56.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at com.amazonaws.http.conn.ClientConnectionManagerFactory$Handler.invoke(ClientConnectionManagerFactory.java:76)
+	at com.amazonaws.http.conn.$Proxy33.connect(Unknown Source)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at com.amazonaws.thirdparty.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at com.amazonaws.thirdparty.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at com.amazonaws.thirdparty.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
+	at com.amazonaws.thirdparty.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:56)
+	at com.amazonaws.http.apache.client.impl.SdkHttpClient.execute(SdkHttpClient.java:72)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeOneRequest(AmazonHttpClient.java:1346)
+	at com.amazonaws.http.AmazonHttpClient$RequestExecutor.executeHelper(AmazonHttpClient.java:1157)
+	... 56 more
+
+[2025-12-22 14:18:52] [TA/Trades] [Export] Starting CSV export by ENTRY YEAR (Spark)...
+[2025-12-22 14:23:56] [TA/Trades] [Export] Found 7 years to export.
+[2025-12-22 14:23:56] [TA/Trades] [Export] Exporting entry_year=2019...
+[2025-12-22 14:31:30] [TA/Trades] [Export] Year 2019 export complete in 454.0s → /opt/work/trades/by_year/2019_2025-12-22_14-23
+[2025-12-22 14:31:30] [TA/Trades] [Export] Exporting entry_year=2020...
+[2025-12-22 14:38:41] [TA/Trades] [Export] Year 2020 export complete in 430.9s → /opt/work/trades/by_year/2020_2025-12-22_14-23
+[2025-12-22 14:38:41] [TA/Trades] [Export] Exporting entry_year=2021...
+[2025-12-22 14:45:32] [TA/Trades] [Export] Year 2021 export complete in 411.8s → /opt/work/trades/by_year/2021_2025-12-22_14-23
+[2025-12-22 14:45:32] [TA/Trades] [Export] Exporting entry_year=2022...
+[2025-12-22 14:52:58] [TA/Trades] [Export] Year 2022 export complete in 445.7s → /opt/work/trades/by_year/2022_2025-12-22_14-23
+[2025-12-22 14:52:58] [TA/Trades] [Export] Exporting entry_year=2023...
+[2025-12-22 15:00:03] [TA/Trades] [Export] Year 2023 export complete in 424.8s → /opt/work/trades/by_year/2023_2025-12-22_14-23
+[2025-12-22 15:00:03] [TA/Trades] [Export] Exporting entry_year=2024...
+[2025-12-22 15:07:19] [TA/Trades] [Export] Year 2024 export complete in 435.6s → /opt/work/trades/by_year/2024_2025-12-22_14-23
+[2025-12-22 15:07:19] [TA/Trades] [Export] Exporting entry_year=2025...
+[2025-12-22 15:14:36] [TA/Trades] [Export] Year 2025 export complete in 437.6s → /opt/work/trades/by_year/2025_2025-12-22_14-23
+[2025-12-22 15:14:36] [TA/Trades] [Export] CSV export finished successfully in 3344.5s.
+[2025-12-29 22:19:52] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2025-12-29 22:20:01] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2025-12-29 22:22:09] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2025-12-29 22:22:09] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2025-12-29 22:56:00] [TA/Trades] [Trades] Batch 1 Finished in 2031.0s.
+[2025-12-29 22:56:00] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2025-12-29 23:28:06] [TA/Trades] [Trades] Batch 2 Finished in 1926.0s.
+[2025-12-29 23:28:06] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2025-12-30 00:00:21] [TA/Trades] [Trades] Batch 3 Finished in 1935.3s.
+[2025-12-30 00:00:21] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2025-12-30 00:32:52] [TA/Trades] [Trades] Batch 4 Finished in 1950.7s.
+[2025-12-30 00:32:52] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2025-12-30 00:37:01] [TA/Trades] [Trades] Batch 5 Finished in 249.4s.
+[2025-12-30 00:37:01] [TA/Trades] [Trades] Full Production Rip Complete in 8229.0s.
+[2025-12-30 00:50:03] [TA/Trades] [Export] Starting trades CSV export.
+[2025-12-30 00:50:03] [TA/Trades] [Export] Reading trades from: s3a://russel-data-test/tradesDAY1K/
+[2025-12-30 00:50:31] [TA/Trades] [Export] Coalescing to single CSV partition...
+[2025-12-30 00:52:32] [TA/Trades] [Export] ERROR during trades CSV export.
+[2025-12-30 01:00:29] [TA/Trades] [Export] Starting trades CSV export.
+[2025-12-30 01:00:29] [TA/Trades] [Export] Reading trades from: s3a://russel-data-test/tradesDAY1K/
+[2025-12-30 01:00:52] [TA/Trades] [Export] Coalescing to single CSV partition...
+[2025-12-30 01:02:58] [TA/Trades] [Export] ERROR during trades CSV export.
+[2025-12-30 01:02:58] [TA/Trades] [Export] Exception: [UNSUPPORTED_DATA_TYPE_FOR_DATASOURCE] The CSV datasource doesn't support the column `day5_array` of the type "ARRAY<DOUBLE>".
+[2025-12-30 01:12:22] [TA/Trades] [Export] Starting trades CSV export.
+[2025-12-30 01:12:22] [TA/Trades] [Export] Reading trades from: s3a://russel-data-test/tradesDAY1K/
+[2025-12-30 01:12:46] [TA/Trades] [Export] ERROR during trades CSV export.
+[2025-12-30 01:12:46] [TA/Trades] [Export] Exception: name 'ArrayType' is not defined
+[2025-12-30 01:13:28] [TA/Trades] [Export] Starting trades CSV export.
+[2025-12-30 01:13:28] [TA/Trades] [Export] Reading trades from: s3a://russel-data-test/tradesDAY1K/
+[2025-12-30 01:13:51] [TA/Trades] [Export] JSON-serialized day snapshot columns for CSV: ['day5_array', 'day10_array', 'day15_array', 'day20_array', 'day30_array', 'day35_array']
+[2025-12-30 01:13:51] [TA/Trades] [Export] Coalescing to single CSV partition...
+[2025-12-30 01:16:01] [TA/Trades] [Export] ERROR during trades CSV export.
+[2025-12-30 01:16:01] [TA/Trades] [Export] Exception: [UNSUPPORTED_DATA_TYPE_FOR_DATASOURCE] The CSV datasource doesn't support the column `pyramid_events` of the type "ARRAY<STRUCT<day: INT, timestamp: TIMESTAMP, open: DOUBLE, close: DOUBLE, atr: DOUBLE, self_z: DOUBLE, market_z: DOUBLE, event_type: STRING, qty_delta: DOUBLE, position_qty: DOUBLE, add_count: INT, avg_entry_after: DOUBLE>>".
+[2025-12-30 01:22:33] [TA/Trades] [Export] Starting trades CSV export.
+[2025-12-30 01:22:33] [TA/Trades] [Export] Reading trades from: s3a://russel-data-test/tradesDAY1K/
+[2025-12-30 01:22:56] [TA/Trades] [Export] Dropping pyramid_events for CSV export.
+[2025-12-30 01:22:56] [TA/Trades] [Export] JSON-serialized day snapshot columns: ['day5_array', 'day10_array', 'day15_array', 'day20_array', 'day30_array', 'day35_array']
+[2025-12-30 01:22:56] [TA/Trades] [Export] Coalescing to single CSV partition...
+[2025-12-30 01:25:12] [TA/Trades] [Export] Trades CSV successfully written to: s3a://russel-data-test/tradesDAY1K//trades.csv
+[2026-01-02 00:07:29] [TA/Trades] [Export] Starting LOCAL (Docker-mounted) trades CSV export.
+[2026-01-02 00:07:29] [TA/Trades] [Export] Reading trades from S3: s3a://russel-data-test/tradesDAY1K/
+[2026-01-02 00:07:29] [TA/Trades] [Export] Writing CSV to container path: file:///data/trades/trades.csv
+[2026-01-02 00:07:55] [TA/Trades] [Export] ERROR during local CSV export.
+[2026-01-02 00:07:55] [TA/Trades] [Export] Exception: An error occurred while calling o52.parquet.
+: java.lang.AssertionError: assertion failed: Conflicting directory structures detected. Suspicious paths:
+	s3a://russel-data-test/tradesday1k/trades.csv
+	s3a://russel-data-test/tradesday1k
+
+If provided paths are partition directories, please set "basePath" in the options of the data source to specify the root directory of the table. If there are multiple root directories, please load them separately and then union them.
+	at scala.Predef$.assert(Predef.scala:223)
+	at org.apache.spark.sql.execution.datasources.PartitioningUtils$.parsePartitions(PartitioningUtils.scala:178)
+	at org.apache.spark.sql.execution.datasources.PartitioningUtils$.parsePartitions(PartitioningUtils.scala:110)
+	at org.apache.spark.sql.execution.datasources.PartitioningAwareFileIndex.inferPartitioning(PartitioningAwareFileIndex.scala:201)
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex.partitionSpec(InMemoryFileIndex.scala:75)
+	at org.apache.spark.sql.execution.datasources.PartitioningAwareFileIndex.partitionSchema(PartitioningAwareFileIndex.scala:51)
+	at org.apache.spark.sql.execution.datasources.DataSource.getOrInferFileFormatSchema(DataSource.scala:167)
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:407)
+	at org.apache.spark.sql.DataFrameReader.loadV1Source(DataFrameReader.scala:229)
+	at org.apache.spark.sql.DataFrameReader.$anonfun$load$2(DataFrameReader.scala:211)
+	at scala.Option.getOrElse(Option.scala:189)
+	at org.apache.spark.sql.DataFrameReader.load(DataFrameReader.scala:211)
+	at org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:563)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+
+[2026-01-02 18:15:52] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-01-02 18:16:00] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-01-02 18:17:38] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-01-02 18:17:38] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-01-02 18:45:33] [TA/Trades] [Trades] Batch 1 Finished in 1674.2s.
+[2026-01-02 18:45:33] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-01-02 19:17:32] [TA/Trades] [Trades] Batch 2 Finished in 1919.8s.
+[2026-01-02 19:17:32] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-01-02 19:46:25] [TA/Trades] [Trades] Batch 3 Finished in 1732.9s.
+[2026-01-02 19:46:25] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-01-02 20:13:22] [TA/Trades] [Trades] Batch 4 Finished in 1616.4s.
+[2026-01-02 20:13:22] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-01-02 20:16:37] [TA/Trades] [Trades] Batch 5 Finished in 195.6s.
+[2026-01-02 20:16:37] [TA/Trades] [Trades] Full Production Rip Complete in 7245.5s.
+[2026-01-02 20:16:37] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-01-02 20:16:37] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-01-02 20:16:37] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_7db177c7e08e4223b1c6a55379f6d09f
+[2026-01-02 20:16:37] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades.csv
+[2026-01-02 20:16:59] [TA/Trades] [Export] Dropping pyramid_events for CSV export.
+[2026-01-02 20:16:59] [TA/Trades] [Export] JSON-serialized day snapshot columns: ['day5_array', 'day10_array', 'day15_array', 'day20_array', 'day30_array', 'day35_array']
+[2026-01-02 20:16:59] [TA/Trades] [Export] Coalescing to a single CSV part...
+[2026-01-02 20:25:48] [TA/Trades] [Export] SUCCESS: Wrote single local CSV file: /opt/work/trades/trades.csv
+[2026-02-22 17:50:30] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-22 17:50:41] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-02-22 17:51:37] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-02-22 17:51:37] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-02-22 17:55:22] [TA/Trades] [Trades] Batch 1 Finished in 225.5s.
+[2026-02-22 17:55:22] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-02-22 17:58:57] [TA/Trades] [Trades] Batch 2 Finished in 214.2s.
+[2026-02-22 17:58:57] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-02-22 18:02:14] [TA/Trades] [Trades] Batch 3 Finished in 196.9s.
+[2026-02-22 18:02:14] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-02-22 18:06:05] [TA/Trades] [Trades] Batch 4 Finished in 231.6s.
+[2026-02-22 18:06:05] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-02-22 18:06:49] [TA/Trades] [Trades] Batch 5 Finished in 43.2s.
+[2026-02-22 18:06:49] [TA/Trades] [Trades] Full Production Rip Complete in 978.3s.
+[2026-02-22 18:06:49] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-02-22 18:06:49] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-02-22 18:06:49] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_ce4abfee1b1a42c7ae626536841ed598
+[2026-02-22 18:06:49] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-02-22 18:06:59] [TA/Trades] [Export] Dropping pyramid_events for CSV export.
+[2026-02-22 18:06:59] [TA/Trades] [Export] JSON-serialized day snapshot columns: ['day5_array', 'day10_array', 'day15_array', 'day20_array']
+[2026-02-22 18:06:59] [TA/Trades] [Export] Coalescing to a single CSV part...
+[2026-02-22 18:06:59] [TA/Trades] [Export] ERROR during local one-file CSV export.
+[2026-02-22 18:06:59] [TA/Trades] [Export] Exception: [UNSUPPORTED_DATA_TYPE_FOR_DATASOURCE] The CSV datasource doesn't support the column `day30_array` of the type "ARRAY<DOUBLE>".
+[2026-02-22 18:56:30] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-22 18:56:43] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-02-22 18:57:47] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-02-22 18:57:47] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-02-22 19:01:40] [TA/Trades] [Trades] Batch 1 Finished in 232.7s.
+[2026-02-22 19:01:40] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-02-22 19:05:02] [TA/Trades] [Trades] Batch 2 Finished in 202.1s.
+[2026-02-22 19:05:02] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-02-22 19:08:20] [TA/Trades] [Trades] Batch 3 Finished in 197.8s.
+[2026-02-22 19:08:20] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-02-22 19:11:40] [TA/Trades] [Trades] Batch 4 Finished in 200.2s.
+[2026-02-22 19:11:40] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-02-22 19:12:18] [TA/Trades] [Trades] Batch 5 Finished in 38.5s.
+[2026-02-22 19:12:18] [TA/Trades] [Trades] Full Production Rip Complete in 948.3s.
+[2026-02-22 19:12:18] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-02-22 19:12:18] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-02-22 19:12:18] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_d3ee4373422348a5b632503090c4e5d9
+[2026-02-22 19:12:18] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-02-22 19:12:28] [TA/Trades] [Export] ERROR during local one-file CSV export.
+[2026-02-22 19:12:28] [TA/Trades] [Export] Exception: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `strategy` cannot be resolved. Did you mean one of the following? [`atr`, `entry_date`, `exit_date`, `is_open`, `market_z`].;
+'Filter ('strategy = StrategyB_first_20days)
++- Relation [entry_date#1249,exit_date#1250,entry_price#1251,exit_price#1252,volatility#1253,market_z#1254,mkt_center#1255,mkt_scale#1256,self_z#1257,self_center#1258,self_scale#1259,atr#1260,bars_held_day#1261,is_open#1262,pnl_pct#1263,bb_middle_entry#1264,day5_array#1265,day10_array#1266,day15_array#1267,day20_array#1268,day30_array#1269,day35_array#1270,pyramid_events#1271] parquet
+
+[2026-02-23 02:03:08] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-23 02:03:15] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-02-23 02:04:35] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-02-23 02:04:35] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-02-23 02:33:27] [TA/Trades] [Trades] Batch 1 Finished in 1732.1s.
+[2026-02-23 02:33:27] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-02-23 03:00:44] [TA/Trades] [Trades] Batch 2 Finished in 1637.3s.
+[2026-02-23 03:00:44] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-02-23 03:29:51] [TA/Trades] [Trades] Batch 3 Finished in 1746.5s.
+[2026-02-23 03:29:51] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-02-23 03:59:53] [TA/Trades] [Trades] Batch 4 Finished in 1802.4s.
+[2026-02-23 03:59:53] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-02-23 04:03:53] [TA/Trades] [Trades] Batch 5 Finished in 239.5s.
+[2026-02-23 04:03:53] [TA/Trades] [Trades] Full Production Rip Complete in 7244.7s.
+[2026-02-23 04:03:53] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-02-23 04:03:53] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-02-23 04:03:53] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_62a578ad432044459e470b628a30f9e2
+[2026-02-23 04:03:53] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-02-23 04:04:19] [TA/Trades] [Export] ERROR during local one-file CSV export.
+[2026-02-23 04:04:19] [TA/Trades] [Export] Exception: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column or function parameter with name `strategy` cannot be resolved. Did you mean one of the following? [`atr`, `entry_date`, `exit_date`, `is_open`, `market_z`].;
+'Filter ('strategy = StrategyB_first_20days)
++- Relation [entry_date#1459,exit_date#1460,entry_price#1461,exit_price#1462,volatility#1463,market_z#1464,mkt_center#1465,mkt_scale#1466,self_z#1467,self_center#1468,self_scale#1469,atr#1470,bars_held_day#1471,is_open#1472,pnl_pct#1473,bb_middle_entry#1474,entry_array#1475,day1_array#1476,day2_array#1477,day3_array#1478,day4_array#1479,day5_array#1480,day6_array#1481,day7_array#1482,... 14 more fields] parquet
+
+[2026-02-23 13:32:51] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-23 13:41:43] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-23 13:41:51] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-02-23 13:43:29] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-02-23 13:43:29] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-02-23 14:17:11] [TA/Trades] [Trades] Batch 1 Finished in 2021.5s.
+[2026-02-23 14:17:11] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-02-23 14:48:50] [TA/Trades] [Trades] Batch 2 Finished in 1899.7s.
+[2026-02-23 14:48:50] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-02-23 18:35:38] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-02-23 18:35:45] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-02-23 18:36:54] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-02-23 18:36:54] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-02-23 19:11:32] [TA/Trades] [Trades] Batch 1 Finished in 2078.1s.
+[2026-02-23 19:11:32] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-02-23 19:43:32] [TA/Trades] [Trades] Batch 2 Finished in 1920.1s.
+[2026-02-23 19:43:32] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-02-23 20:20:11] [TA/Trades] [Trades] Batch 3 Finished in 2198.8s.
+[2026-02-23 20:20:11] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-02-23 20:55:47] [TA/Trades] [Trades] Batch 4 Finished in 2135.8s.
+[2026-02-23 20:55:47] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-02-23 21:00:30] [TA/Trades] [Trades] Batch 5 Finished in 283.6s.
+[2026-02-23 21:00:30] [TA/Trades] [Trades] Full Production Rip Complete in 8692.0s.
+[2026-02-23 21:00:30] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-02-23 21:00:30] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-02-23 21:00:30] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_7f230cbd428947db9858fc1787d676a5
+[2026-02-23 21:00:30] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-02-23 21:01:02] [TA/Trades] [Export] JSON-serialized array columns: ['entry_array', 'day1_array', 'day2_array', 'day3_array', 'day4_array', 'day5_array', 'day6_array', 'day7_array', 'day8_array', 'day9_array', 'day10_array', 'day11_array', 'day12_array', 'day13_array', 'day14_array', 'day15_array', 'day16_array', 'day17_array', 'day18_array', 'day19_array', 'day20_array', 'exit_array']
+[2026-02-23 21:01:02] [TA/Trades] [Export] Coalescing to a single CSV part...
+[2026-02-23 21:26:28] [TA/Trades] [Export] SUCCESS: Wrote single local CSV file: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-03-03 14:54:41] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-03-03 14:54:49] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-03-03 14:56:23] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-03-03 14:56:23] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-03-03 15:28:58] [TA/Trades] [Trades] Batch 1 Finished in 1955.7s.
+[2026-03-03 15:28:58] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-03-03 15:59:36] [TA/Trades] [Trades] Batch 2 Finished in 1837.3s.
+[2026-03-03 15:59:36] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-03-03 16:32:40] [TA/Trades] [Trades] Batch 3 Finished in 1984.2s.
+[2026-03-03 16:32:40] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-03-03 17:05:55] [TA/Trades] [Trades] Batch 4 Finished in 1995.5s.
+[2026-03-03 17:05:55] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-03-03 17:10:26] [TA/Trades] [Trades] Batch 5 Finished in 270.8s.
+[2026-03-03 17:10:26] [TA/Trades] [Trades] Full Production Rip Complete in 8145.1s.
+[2026-03-03 17:10:26] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-03-03 17:10:26] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-03-03 17:10:26] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_d826a8d742684b1881709f512f0815d5
+[2026-03-03 17:10:26] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-03-03 17:11:00] [TA/Trades] [Export] JSON-serialized array columns: ['entry_array', 'day1_array', 'day2_array', 'day3_array', 'day4_array', 'day5_array', 'day6_array', 'day7_array', 'day8_array', 'day9_array', 'day10_array', 'day11_array', 'day12_array', 'day13_array', 'day14_array', 'day15_array', 'day16_array', 'day17_array', 'day18_array', 'day19_array', 'day20_array', 'exit_array']
+[2026-03-03 17:11:00] [TA/Trades] [Export] Coalescing to a single CSV part...
+[2026-03-03 17:33:49] [TA/Trades] [Export] SUCCESS: Wrote single local CSV file: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-03-04 03:09:41] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-03-04 03:09:46] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-03-04 03:11:10] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-03-04 03:11:10] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-03-05 19:54:05] [TA/Trades] [Trades] Starting Metadata-Optimized trade generation (v5 metadata + v4 S3 writer).
+[2026-03-05 19:54:11] [TA/Trades] [Trades] Fast Path successful. Found 1027 symbols to process.
+[2026-03-05 19:55:40] [TA/Trades] [Trades] Distributing 1027 symbols into 5 parallel batches.
+[2026-03-05 19:55:40] [TA/Trades] [Trades] Starting Batch 1/5 (Parallel)...
+[2026-03-05 21:23:35] [TA/Trades] [Trades] Batch 1 Finished in 5275.6s.
+[2026-03-05 21:23:35] [TA/Trades] [Trades] Starting Batch 2/5 (Parallel)...
+[2026-03-05 22:54:04] [TA/Trades] [Trades] Batch 2 Finished in 5429.2s.
+[2026-03-05 22:54:04] [TA/Trades] [Trades] Starting Batch 3/5 (Parallel)...
+[2026-03-06 00:22:26] [TA/Trades] [Trades] Batch 3 Finished in 5301.4s.
+[2026-03-06 00:22:26] [TA/Trades] [Trades] Starting Batch 4/5 (Parallel)...
+[2026-03-06 01:46:47] [TA/Trades] [Trades] Batch 4 Finished in 5060.9s.
+[2026-03-06 01:46:47] [TA/Trades] [Trades] Starting Batch 5/5 (Parallel)...
+[2026-03-06 01:55:59] [TA/Trades] [Trades] Batch 5 Finished in 552.0s.
+[2026-03-06 01:55:59] [TA/Trades] [Trades] Full Production Rip Complete in 21713.5s.
+[2026-03-06 01:55:59] [TA/Trades] [Export] Starting LOCAL one-file trades CSV export.
+[2026-03-06 01:55:59] [TA/Trades] [Export] Reading trades from S3 (parquet-only): s3a://russel-data-test/tradesDAY1K/
+[2026-03-06 01:55:59] [TA/Trades] [Export] Writing temp CSV folder locally: /opt/work/trades/_tmp_trades_csv_c88b2dbf84b34ed1962c4366f8f5876e
+[2026-03-06 01:55:59] [TA/Trades] [Export] Final single CSV target: /opt/work/trades/trades_StrategyB_first20days.csv
+[2026-03-06 01:57:10] [TA/Trades] [Export] JSON-serialized array columns: ['day_array_1', 'day_array_2', 'day_array_3', 'day_array_4', 'day_array_5', 'day_array_6', 'day_array_7', 'day_array_8', 'day_array_9', 'day_array_10', 'day_array_11', 'day_array_12', 'day_array_13', 'day_array_14', 'day_array_15', 'day_array_16', 'day_array_17', 'day_array_18', 'day_array_19', 'day_array_20']
+[2026-03-06 01:57:10] [TA/Trades] [Export] Coalescing to a single CSV part...
+[2026-03-06 02:50:39] [TA/Trades] [Export] SUCCESS: Wrote single local CSV file: /opt/work/trades/trades_StrategyB_first20days.csv

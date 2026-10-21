@@ -1,0 +1,516 @@
+2026-08-04 18:03:25 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-08-04 18:03:25 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-08-04 18:03:26 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAYtest.
+2026-08-04 18:03:27 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-08-04 18:03:27 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-08-04 18:03:29 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-08-04 18:03:38 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-08-04 18:03:38 [MetadataManager] Reconciliation Complete.
+2026-08-04 18:03:38 [MetadataManager] Status breakdown (0 tickers total):
+2026-08-04 18:03:38 [MetadataManager]   SYNCED                  0 / 0
+2026-08-04 18:03:38 [MetadataManager]   UPDATE_NEEDED_TA        0 / 0
+2026-08-04 18:03:38 [MetadataManager]   PENDING_TA              0 / 0
+2026-08-04 18:03:38 [MetadataManager]   UPDATE_NEEDED_HS        0 / 0
+2026-08-04 18:03:38 [MetadataManager]   UNAVAILABLE             0 / 0
+2026-08-04 18:03:38 [MetadataManager]   NEEDS_BACKFILL          0 / 0
+2026-08-04 18:03:38 [MetadataManager]   NEEDS_KERNEL            0 / 0
+2026-08-04 18:03:38 [MetadataManager]   INACTIVE                0 / 0
+2026-08-04 18:03:38 [MetadataManager]   UNTRACKED               0 / 0
+2026-08-04 18:05:43 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-08-04 18:05:43 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-08-04 18:05:43 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-08-04 18:05:43 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAY1K.
+2026-08-04 18:05:43 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAY1K.
+2026-08-04 18:05:43 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAY1K.parquet...
+2026-08-04 18:05:48 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAY1K.json
+2026-08-04 18:05:48 [MetadataManager] Reconciliation Complete.
+2026-08-04 18:05:48 [MetadataManager] Status breakdown (0 tickers total):
+2026-08-04 18:05:48 [MetadataManager]   SYNCED                  0 / 0
+2026-08-04 18:05:48 [MetadataManager]   UPDATE_NEEDED_TA        0 / 0
+2026-08-04 18:05:48 [MetadataManager]   PENDING_TA              0 / 0
+2026-08-04 18:05:48 [MetadataManager]   UPDATE_NEEDED_HS        0 / 0
+2026-08-04 18:05:48 [MetadataManager]   UNAVAILABLE             0 / 0
+2026-08-04 18:05:48 [MetadataManager]   NEEDS_BACKFILL          0 / 0
+2026-08-04 18:05:48 [MetadataManager]   NEEDS_KERNEL            0 / 0
+2026-08-04 18:05:48 [MetadataManager]   INACTIVE                0 / 0
+2026-08-04 18:05:48 [MetadataManager]   UNTRACKED               0 / 0
+2026-08-04 18:17:45 [py4j.clientserver] Closing down clientserver connection
+2026-08-04 18:18:07 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-08-04 18:18:07 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-08-04 18:18:08 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAYtest.
+2026-08-04 18:18:09 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-08-04 18:18:09 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-08-04 18:18:12 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-08-04 18:18:22 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-08-04 18:18:22 [MetadataManager] Reconciliation Complete.
+2026-08-04 18:18:23 [MetadataManager] Status breakdown (8 tickers total):
+2026-08-04 18:18:23 [MetadataManager]   SYNCED                  0 / 8
+2026-08-04 18:18:23 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-08-04 18:18:23 [MetadataManager]   PENDING_TA              0 / 8
+2026-08-04 18:18:23 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-08-04 18:18:23 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-08-04 18:18:23 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-08-04 18:18:23 [MetadataManager]   NEEDS_KERNEL            5 / 8
+2026-08-04 18:18:23 [MetadataManager]   INACTIVE                3 / 8
+2026-08-04 18:18:23 [MetadataManager]   UNTRACKED               0 / 8
+2026-08-04 18:21:45 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-08-04 18:21:45 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-08-04 18:21:45 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-08-04 18:21:45 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAY1K.
+2026-08-04 18:21:45 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAY1K.
+2026-08-04 18:21:46 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAY1K.parquet...
+2026-08-04 18:22:05 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAY1K.json
+2026-08-04 18:22:05 [MetadataManager] Reconciliation Complete.
+2026-08-04 18:22:07 [MetadataManager] Status breakdown (1183 tickers total):
+2026-08-04 18:22:07 [MetadataManager]   SYNCED                  0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   UPDATE_NEEDED_TA        0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   PENDING_TA              0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   UPDATE_NEEDED_HS        0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   UNAVAILABLE             0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   NEEDS_BACKFILL          0 / 1183
+2026-08-04 18:22:07 [MetadataManager]   NEEDS_KERNEL         1012 / 1183
+2026-08-04 18:22:07 [MetadataManager]   INACTIVE              171 / 1183
+2026-08-04 18:22:07 [MetadataManager]   UNTRACKED               0 / 1183
+2026-08-04 18:30:19 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-08-04 18:30:19 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-08-04 18:30:19 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAY1K.
+2026-08-04 18:30:19 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAY1K.
+2026-08-04 18:30:21 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAY1K.parquet...
+2026-08-04 18:30:40 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAY1K.json
+2026-08-04 18:30:40 [MetadataManager] Reconciliation Complete.
+2026-08-04 18:30:42 [MetadataManager] Status breakdown (1183 tickers total):
+2026-08-04 18:30:42 [MetadataManager]   SYNCED                  0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   UPDATE_NEEDED_TA        0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   PENDING_TA              0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   UPDATE_NEEDED_HS        0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   UNAVAILABLE             0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   NEEDS_BACKFILL          0 / 1183
+2026-08-04 18:30:42 [MetadataManager]   NEEDS_KERNEL         1012 / 1183
+2026-08-04 18:30:42 [MetadataManager]   INACTIVE              171 / 1183
+2026-08-04 18:30:42 [MetadataManager]   UNTRACKED               0 / 1183
+2026-08-04 18:31:24 [py4j.clientserver] Closing down clientserver connection
+2026-09-13 17:31:25 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-13 17:31:25 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-13 17:31:27 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAYtest.
+2026-09-13 17:31:27 [MetadataManagerYear] No historic data found ([PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAYtest.). Treating store as empty.
+2026-09-13 17:31:28 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-13 17:31:45 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-13 17:31:48 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-13 17:31:48 [MetadataManagerYear]   SYNCED              0 / 35
+2026-09-13 17:31:48 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-13 17:31:48 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-13 17:31:48 [MetadataManagerYear]   NEEDS_DATA         35 / 35
+2026-09-13 17:31:48 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-13 17:31:48 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAYtest.
+2026-09-13 17:31:48 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-13 17:31:48 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-13 17:31:50 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-13 17:32:02 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-13 17:32:02 [MetadataManager] Reconciliation Complete.
+2026-09-13 17:32:03 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-13 17:32:03 [MetadataManager]   SYNCED                  0 / 8
+2026-09-13 17:32:03 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-13 17:32:03 [MetadataManager]   PENDING_TA              0 / 8
+2026-09-13 17:32:03 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-13 17:32:03 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-13 17:32:03 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-13 17:32:03 [MetadataManager]   NEEDS_KERNEL            8 / 8
+2026-09-13 17:32:03 [MetadataManager]   INACTIVE                0 / 8
+2026-09-13 17:32:03 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-13 17:32:22 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-09-13 17:32:22 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-09-13 17:32:22 [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+2026-09-13 17:32:22 [TA/Trades] [TA] Error reading historic symbols: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-09-13 17:32:22 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-13 17:32:23 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-09-13 17:32:23 [MetadataManagerYear] No historic data found ([PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.). Treating store as empty.
+2026-09-13 17:32:23 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAY1K.parquet...
+2026-09-13 17:33:01 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAY1K.json
+2026-09-13 17:33:04 [MetadataManagerYear] Yearly status breakdown (6141 symbol-years):
+2026-09-13 17:33:04 [MetadataManagerYear]   SYNCED              0 / 6141
+2026-09-13 17:33:04 [MetadataManagerYear]   PARTIAL_TAIL        0 / 6141
+2026-09-13 17:33:04 [MetadataManagerYear]   PARTIAL_HEAD        0 / 6141
+2026-09-13 17:33:04 [MetadataManagerYear]   NEEDS_DATA       6141 / 6141
+2026-09-13 17:33:04 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-13 17:33:04 [S3Store] Failed to read historic data from file:///opt/work/spark-data/historicDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-09-13 17:33:04 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAY1K.
+2026-09-13 17:33:04 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAY1K/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAY1K.
+2026-09-13 17:33:07 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAY1K.parquet...
+2026-09-13 17:33:48 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAY1K.json
+2026-09-13 17:33:48 [MetadataManager] Reconciliation Complete.
+2026-09-13 17:33:51 [MetadataManager] Status breakdown (1183 tickers total):
+2026-09-13 17:33:51 [MetadataManager]   SYNCED                  0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   UPDATE_NEEDED_TA        0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   PENDING_TA              0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   UPDATE_NEEDED_HS        0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   UNAVAILABLE             0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   NEEDS_BACKFILL          0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   NEEDS_KERNEL         1183 / 1183
+2026-09-13 17:33:51 [MetadataManager]   INACTIVE                0 / 1183
+2026-09-13 17:33:51 [MetadataManager]   UNTRACKED               0 / 1183
+2026-09-13 17:41:56 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 20:43:27 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 20:48:08 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 20:48:35 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 20:48:35 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 20:48:37 [CoreBuild] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+2026-09-23 20:48:38 [CoreBuild] [Bootstrap] Russell 2019-2020: Downloading 2019-07-01 to 2020-06-30...
+2026-09-23 20:48:49 [CoreBuild] [Bootstrap] Russell 2019-2020: Writing to S3...
+2026-09-23 20:48:59 [CoreBuild] [Bootstrap] Russell 2019-2020: Done.
+2026-09-23 20:48:59 [CoreBuild] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+2026-09-23 20:49:04 [CoreBuild] [Bootstrap] Russell 2020-2021: Downloading 2020-07-01 to 2021-06-30...
+2026-09-23 20:49:08 [CoreBuild] [Bootstrap] Russell 2020-2021: Writing to S3...
+2026-09-23 20:49:22 [CoreBuild] [Bootstrap] Russell 2020-2021: Done.
+2026-09-23 20:49:22 [CoreBuild] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+2026-09-23 20:49:28 [CoreBuild] [Bootstrap] Russell 2021-2022: Downloading 2021-07-01 to 2022-06-30...
+2026-09-23 20:49:34 [CoreBuild] [Bootstrap] Russell 2021-2022: Writing to S3...
+2026-09-23 20:49:47 [CoreBuild] [Bootstrap] Russell 2021-2022: Done.
+2026-09-23 20:49:47 [CoreBuild] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+2026-09-23 20:49:51 [CoreBuild] [Bootstrap] Russell 2022-2023: Downloading 2022-07-01 to 2023-06-30...
+2026-09-23 20:49:57 [CoreBuild] [Bootstrap] Russell 2022-2023: Writing to S3...
+2026-09-23 20:50:09 [CoreBuild] [Bootstrap] Russell 2022-2023: Done.
+2026-09-23 20:50:09 [CoreBuild] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+2026-09-23 20:50:22 [CoreBuild] [Bootstrap] Russell 2023-2024: Downloading 2023-07-01 to 2024-06-30...
+2026-09-23 20:50:27 [CoreBuild] [Bootstrap] Russell 2023-2024: Writing to S3...
+2026-09-23 20:50:41 [CoreBuild] [Bootstrap] Russell 2023-2024: Done.
+2026-09-23 20:50:41 [CoreBuild] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+2026-09-23 20:50:47 [CoreBuild] [Bootstrap] Russell 2024-2025: Downloading 2024-07-01 to 2025-06-30...
+2026-09-23 20:50:53 [CoreBuild] [Bootstrap] Russell 2024-2025: Writing to S3...
+2026-09-23 20:51:06 [CoreBuild] [Bootstrap] Russell 2024-2025: Done.
+2026-09-23 20:51:06 [CoreBuild] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+2026-09-23 20:51:14 [CoreBuild] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+2026-09-23 20:51:14 [CoreBuild] [Bootstrap] Russell 2025-2026: already present → skipping.
+2026-09-23 20:51:14 [CoreBuild] All Russell bulk years ensured. Running smart incremental catch-up...
+2026-09-23 20:51:14 [CoreBuild] [Update] Starting Smart Update (Current Russell + Open Trades)...
+2026-09-23 20:51:14 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 20:51:16 [CoreBuild] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+2026-09-23 20:51:16 [CoreBuild] [Update] No existing trades table found. Ignoring open trades criteria.
+2026-09-23 20:51:16 [CoreBuild] [Update] Total unique symbols to monitor: 5
+2026-09-23 20:51:16 [CoreBuild] [Update] Scanning full S3 historic data (Slow)...
+2026-09-23 20:51:23 [CoreBuild] [Update] Updating 3 active symbols...
+2026-09-23 20:51:23 [CoreBuild] [Update] Downloading gap: 2025-06-28 -> 2026-09-23
+2026-09-23 20:51:36 [CoreBuild] [Update] Appending 930 new rows to S3...
+2026-09-23 20:51:46 [CoreBuild] [Update] Smart catch-up complete.
+2026-09-23 20:51:46 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-09-23 20:51:46 [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+2026-09-23 20:51:47 [TA/Trades] [TA] Error reading historic symbols: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-09-23 20:51:47 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 20:51:50 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 20:52:13 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 20:52:17 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 20:52:17 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 20:52:17 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 20:52:17 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 20:52:17 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 20:52:17 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 20:52:23 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 20:52:23 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 20:52:24 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 20:52:39 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 20:52:39 [MetadataManager] Reconciliation Complete.
+2026-09-23 20:52:40 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 20:52:40 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 20:52:40 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 20:52:40 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 20:52:40 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 20:52:40 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 20:52:40 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 20:52:40 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 20:52:40 [MetadataManager]   INACTIVE                3 / 8
+2026-09-23 20:52:40 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:01:59 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 22:03:25 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 22:03:25 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:03:35 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:04:00 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:04:05 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:04:05 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:04:05 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:04:05 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:04:05 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:04:06 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:04:09 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 22:04:09 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:04:10 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:04:24 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:04:24 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:04:25 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:04:25 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 22:04:25 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:04:25 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 22:04:25 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:04:25 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:04:25 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:04:25 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:04:25 [MetadataManager]   INACTIVE                0 / 8
+2026-09-23 22:04:25 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:04:25 [MetadataManager]   UNEXPECTED STATUS INACTIVE_PENDING_TA: 3
+2026-09-23 22:08:00 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:08:06 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:08:26 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:08:28 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:08:28 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:08:28 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:08:28 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:08:28 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:08:28 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:08:32 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 22:08:32 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:08:33 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:08:48 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:08:48 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:08:50 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:08:50 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 22:08:50 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:08:50 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 22:08:50 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:08:50 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:08:50 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:08:50 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:08:50 [MetadataManager]   INACTIVE                0 / 8
+2026-09-23 22:08:50 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:08:50 [MetadataManager]   UNEXPECTED STATUS INACTIVE_PENDING_TA: 3
+2026-09-23 22:09:10 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 22:09:40 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 22:09:40 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:09:49 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:10:13 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:10:16 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:10:16 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:10:16 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:10:16 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:10:16 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:10:16 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:10:22 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 22:10:22 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:10:23 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:10:37 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:10:37 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:10:38 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:10:38 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 22:10:38 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:10:38 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 22:10:38 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:10:38 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:10:38 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:10:38 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:10:38 [MetadataManager]   INACTIVE_PENDING_TA      3 / 8
+2026-09-23 22:10:38 [MetadataManager]   INACTIVE_STALE_TA       0 / 8
+2026-09-23 22:10:38 [MetadataManager]   INACTIVE                0 / 8
+2026-09-23 22:10:38 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:11:14 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:11:16 [CoreBuild] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+2026-09-23 22:11:25 [CoreBuild] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+2026-09-23 22:11:25 [CoreBuild] [Bootstrap] Russell 2019-2020: already present → skipping.
+2026-09-23 22:11:25 [CoreBuild] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+2026-09-23 22:11:36 [CoreBuild] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+2026-09-23 22:11:36 [CoreBuild] [Bootstrap] Russell 2020-2021: already present → skipping.
+2026-09-23 22:11:36 [CoreBuild] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+2026-09-23 22:11:48 [CoreBuild] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+2026-09-23 22:11:48 [CoreBuild] [Bootstrap] Russell 2021-2022: already present → skipping.
+2026-09-23 22:11:48 [CoreBuild] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+2026-09-23 22:11:57 [CoreBuild] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+2026-09-23 22:11:57 [CoreBuild] [Bootstrap] Russell 2022-2023: already present → skipping.
+2026-09-23 22:11:57 [CoreBuild] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+2026-09-23 22:12:07 [CoreBuild] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+2026-09-23 22:12:07 [CoreBuild] [Bootstrap] Russell 2023-2024: already present → skipping.
+2026-09-23 22:12:07 [CoreBuild] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+2026-09-23 22:12:13 [CoreBuild] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+2026-09-23 22:12:13 [CoreBuild] [Bootstrap] Russell 2024-2025: already present → skipping.
+2026-09-23 22:12:13 [CoreBuild] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+2026-09-23 22:12:24 [CoreBuild] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+2026-09-23 22:12:24 [CoreBuild] [Bootstrap] Russell 2025-2026: already present → skipping.
+2026-09-23 22:12:24 [CoreBuild] All Russell bulk years ensured. Running smart incremental catch-up...
+2026-09-23 22:12:24 [CoreBuild] [Update] Starting Smart Update (Current Russell + Open Trades)...
+2026-09-23 22:12:24 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:12:26 [CoreBuild] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+2026-09-23 22:12:26 [CoreBuild] [Update] No existing trades table found. Ignoring open trades criteria.
+2026-09-23 22:12:26 [CoreBuild] [Update] Total unique symbols to monitor: 5
+2026-09-23 22:12:26 [CoreBuild] [Update] Scanning full S3 historic data (Slow)...
+2026-09-23 22:12:33 [CoreBuild] [Update] All active symbols are up to date.
+2026-09-23 22:12:33 [S3Store] [Store] dataset='russell_1k' -> file:///opt/work/spark-data/*DAY1K/
+2026-09-23 22:12:33 [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+2026-09-23 22:12:33 [TA/Trades] [TA] Error reading historic symbols: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/historicDAY1K.
+2026-09-23 22:12:33 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:12:40 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:13:00 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:13:03 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:13:03 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:13:03 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:13:03 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:13:03 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:13:03 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:13:09 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 22:13:09 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:13:10 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:13:27 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:13:27 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:13:28 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:13:28 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 22:13:28 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:13:28 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 22:13:28 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:13:28 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:13:28 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:13:28 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:13:28 [MetadataManager]   INACTIVE_PENDING_TA      3 / 8
+2026-09-23 22:13:28 [MetadataManager]   INACTIVE_STALE_TA       0 / 8
+2026-09-23 22:13:28 [MetadataManager]   INACTIVE                0 / 8
+2026-09-23 22:13:28 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:16:55 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 22:41:25 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 22:41:25 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:41:41 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:42:09 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:42:12 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:42:12 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:42:12 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:42:12 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:42:12 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:42:12 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:42:18 [S3Store] Failed to read TA data from file:///opt/work/spark-data/ta_signalsDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/ta_signalsDAYtest.
+2026-09-23 22:42:19 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:42:22 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:42:38 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:42:38 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:42:40 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:42:40 [MetadataManager]   SYNCED                  0 / 8
+2026-09-23 22:42:40 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:42:40 [MetadataManager]   PENDING_TA              3 / 8
+2026-09-23 22:42:40 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:42:40 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:42:40 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:42:40 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:42:40 [MetadataManager]   INACTIVE_PENDING_TA      3 / 8
+2026-09-23 22:42:40 [MetadataManager]   INACTIVE_STALE_TA       0 / 8
+2026-09-23 22:42:40 [MetadataManager]   INACTIVE                0 / 8
+2026-09-23 22:42:40 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:43:27 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:43:29 [CoreBuild] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+2026-09-23 22:43:44 [CoreBuild] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+2026-09-23 22:43:44 [CoreBuild] [Bootstrap] Russell 2019-2020: already present → skipping.
+2026-09-23 22:43:44 [CoreBuild] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+2026-09-23 22:44:01 [CoreBuild] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+2026-09-23 22:44:01 [CoreBuild] [Bootstrap] Russell 2020-2021: already present → skipping.
+2026-09-23 22:44:01 [CoreBuild] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+2026-09-23 22:44:15 [CoreBuild] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+2026-09-23 22:44:15 [CoreBuild] [Bootstrap] Russell 2021-2022: already present → skipping.
+2026-09-23 22:44:15 [CoreBuild] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+2026-09-23 22:44:29 [CoreBuild] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+2026-09-23 22:44:29 [CoreBuild] [Bootstrap] Russell 2022-2023: already present → skipping.
+2026-09-23 22:44:29 [CoreBuild] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+2026-09-23 22:44:43 [CoreBuild] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+2026-09-23 22:44:43 [CoreBuild] [Bootstrap] Russell 2023-2024: already present → skipping.
+2026-09-23 22:44:43 [CoreBuild] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+2026-09-23 22:44:59 [CoreBuild] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+2026-09-23 22:44:59 [CoreBuild] [Bootstrap] Russell 2024-2025: already present → skipping.
+2026-09-23 22:44:59 [CoreBuild] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+2026-09-23 22:45:14 [CoreBuild] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+2026-09-23 22:45:14 [CoreBuild] [Bootstrap] Russell 2025-2026: already present → skipping.
+2026-09-23 22:45:14 [CoreBuild] All Russell bulk years ensured. Running smart incremental catch-up...
+2026-09-23 22:45:14 [CoreBuild] [Update] Starting Smart Update (Current Russell + Open Trades)...
+2026-09-23 22:45:14 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:45:16 [CoreBuild] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+2026-09-23 22:45:16 [CoreBuild] [Update] No existing trades table found. Ignoring open trades criteria.
+2026-09-23 22:45:16 [CoreBuild] [Update] Total unique symbols to monitor: 5
+2026-09-23 22:45:16 [CoreBuild] [Update] Scanning full S3 historic data (Slow)...
+2026-09-23 22:45:26 [CoreBuild] [Update] All active symbols are up to date.
+2026-09-23 22:49:03 [py4j.clientserver] Closing down clientserver connection
+2026-09-23 22:49:24 [S3Store] [Store] dataset='testing' -> file:///opt/work/spark-data/*DAYtest/
+2026-09-23 22:49:25 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:49:27 [CoreBuild] [build_core] ===== Russell 2019-2020 (1/7) | 5 tickers =====
+2026-09-23 22:49:46 [CoreBuild] [Russell 2019-2020] (Canary: MMM) both 2019/2020 present → OK
+2026-09-23 22:49:46 [CoreBuild] [Bootstrap] Russell 2019-2020: already present → skipping.
+2026-09-23 22:49:46 [CoreBuild] [build_core] ===== Russell 2020-2021 (2/7) | 5 tickers =====
+2026-09-23 22:50:03 [CoreBuild] [Russell 2020-2021] (Canary: MMM) both 2020/2021 present → OK
+2026-09-23 22:50:03 [CoreBuild] [Bootstrap] Russell 2020-2021: already present → skipping.
+2026-09-23 22:50:03 [CoreBuild] [build_core] ===== Russell 2021-2022 (3/7) | 5 tickers =====
+2026-09-23 22:50:19 [CoreBuild] [Russell 2021-2022] (Canary: MMM) both 2021/2022 present → OK
+2026-09-23 22:50:19 [CoreBuild] [Bootstrap] Russell 2021-2022: already present → skipping.
+2026-09-23 22:50:19 [CoreBuild] [build_core] ===== Russell 2022-2023 (4/7) | 5 tickers =====
+2026-09-23 22:50:33 [CoreBuild] [Russell 2022-2023] (Canary: TXG) both 2022/2023 present → OK
+2026-09-23 22:50:33 [CoreBuild] [Bootstrap] Russell 2022-2023: already present → skipping.
+2026-09-23 22:50:33 [CoreBuild] [build_core] ===== Russell 2023-2024 (5/7) | 5 tickers =====
+2026-09-23 22:50:45 [CoreBuild] [Russell 2023-2024] (Canary: TXG) both 2023/2024 present → OK
+2026-09-23 22:50:45 [CoreBuild] [Bootstrap] Russell 2023-2024: already present → skipping.
+2026-09-23 22:50:45 [CoreBuild] [build_core] ===== Russell 2024-2025 (6/7) | 5 tickers =====
+2026-09-23 22:50:57 [CoreBuild] [Russell 2024-2025] (Canary: TXG) both 2024/2025 present → OK
+2026-09-23 22:50:57 [CoreBuild] [Bootstrap] Russell 2024-2025: already present → skipping.
+2026-09-23 22:50:57 [CoreBuild] [build_core] ===== Russell 2025-2026 (7/7) | 5 tickers =====
+2026-09-23 22:51:09 [CoreBuild] [Russell 2025-2026] (Canary: MMM) LAST YEAR → 2025 present → OK
+2026-09-23 22:51:09 [CoreBuild] [Bootstrap] Russell 2025-2026: already present → skipping.
+2026-09-23 22:51:09 [CoreBuild] All Russell bulk years ensured. Running smart incremental catch-up...
+2026-09-23 22:51:09 [CoreBuild] [Update] Starting Smart Update (Current Russell + Open Trades)...
+2026-09-23 22:51:09 [CoreBuild] Loaded headers: ['2019-2020', '2020-2021', '2021-2022', '2022-2023', '2023-2024', '2024-2025', '2025-2026']
+2026-09-23 22:51:11 [CoreBuild] [Update] Current Russell Year defined as: 2025-2026 (5 tickers)
+2026-09-23 22:51:12 [CoreBuild] [Update] No existing trades table found. Ignoring open trades criteria.
+2026-09-23 22:51:12 [CoreBuild] [Update] Total unique symbols to monitor: 5
+2026-09-23 22:51:12 [CoreBuild] [Update] Scanning full S3 historic data (Slow)...
+2026-09-23 22:51:25 [CoreBuild] [Update] All active symbols are up to date.
+2026-09-23 22:51:25 [TA/Trades] [TA] Starting ensure_ta_up_to_date (Batch Size: 250)...
+2026-09-23 22:51:35 [TA/Trades] [TA] Loading TA status from Fast Metadata Inventory...
+2026-09-23 22:51:35 [MetadataManager] Attempting to load Fast Inventory from file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:51:36 [TA/Trades] [TA] Fast Load Success. Found 0 symbols in cache.
+2026-09-23 22:51:36 [TA/Trades] [TA] Found 6 historic symbols.
+2026-09-23 22:51:36 [TA/Trades] [TA] Processing 1 batches...
+2026-09-23 22:51:36 [TA/Trades] [TA] Starting Batch 1/1 (6 symbols)...
+2026-09-23 22:51:36 [TA/Trades]    -> Mode: FULL HISTORY (New symbols detected in batch)
+2026-09-23 22:52:26 [TA/Trades] [TA] Batch Finished: 50.1s
+2026-09-23 22:52:26 [TA/Trades] [TA] Update Complete.
+2026-09-23 22:52:26 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:52:32 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:52:56 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:52:59 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:52:59 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:52:59 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:52:59 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:52:59 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:52:59 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:53:09 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:53:11 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:53:31 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:53:31 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:53:32 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:53:32 [MetadataManager]   SYNCED                  3 / 8
+2026-09-23 22:53:32 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:53:32 [MetadataManager]   PENDING_TA              0 / 8
+2026-09-23 22:53:32 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:53:32 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:53:32 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:53:32 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:53:32 [MetadataManager]   INACTIVE_PENDING_TA      0 / 8
+2026-09-23 22:53:32 [MetadataManager]   INACTIVE_STALE_TA       0 / 8
+2026-09-23 22:53:32 [MetadataManager]   INACTIVE                3 / 8
+2026-09-23 22:53:32 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 22:53:32 [TA/Trades] [MarketStats] Starting Market-Wide Stats Calculation...
+2026-09-23 22:53:32 [MetadataManager] Attempting to load Fast Inventory from file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:53:33 [TA/Trades] [MarketStats] Fast Path unavailable ([PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/market_statsDAYtest.). Reverting to S3 check...
+2026-09-23 22:53:33 [TA/Trades] [MarketStats] Fail-safe: No valid stats found on S3. Mode: OVERWRITE.
+2026-09-23 22:53:41 [TA/Trades] [MarketStats] Processing new data (Mode: overwrite)...
+2026-09-23 22:53:55 [TA/Trades] [MarketStats] Update finished in 22.9s.
+2026-09-23 22:54:38 [MetadataManagerYear] YEARLY RECONCILE STARTED (full rebuild)...
+2026-09-23 22:54:46 [MetadataManagerYear] Saving Yearly Manifest to S3: file:///opt/work/spark-data/_manifest_year/inventory_DAYtest.parquet...
+2026-09-23 22:55:06 [MetadataManagerYear] Local report saved to: metadata_reports_year/inventory_DAYtest.json
+2026-09-23 22:55:10 [MetadataManagerYear] Yearly status breakdown (35 symbol-years):
+2026-09-23 22:55:10 [MetadataManagerYear]   SYNCED             33 / 35
+2026-09-23 22:55:10 [MetadataManagerYear]   PARTIAL_TAIL        0 / 35
+2026-09-23 22:55:10 [MetadataManagerYear]   PARTIAL_HEAD        0 / 35
+2026-09-23 22:55:10 [MetadataManagerYear]   NEEDS_DATA          2 / 35
+2026-09-23 22:55:10 [MetadataManager] STARTING DEEP QUALITY CHECK (Dual-Scan Reconciliation)...
+2026-09-23 22:55:20 [S3Store] Failed to read trades from file:///opt/work/spark-data/tradesDAYtest/. Error: [PATH_NOT_FOUND] Path does not exist: file:/opt/work/spark-data/tradesDAYtest.
+2026-09-23 22:55:22 [MetadataManager] Saving Manifest to S3: file:///opt/work/spark-data/_manifest/inventory_DAYtest.parquet...
+2026-09-23 22:55:41 [MetadataManager] Local environment report saved to: metadata_reports/inventory_DAYtest.json
+2026-09-23 22:55:41 [MetadataManager] Reconciliation Complete.
+2026-09-23 22:55:43 [MetadataManager] Status breakdown (8 tickers total):
+2026-09-23 22:55:43 [MetadataManager]   SYNCED                  3 / 8
+2026-09-23 22:55:43 [MetadataManager]   UPDATE_NEEDED_TA        0 / 8
+2026-09-23 22:55:43 [MetadataManager]   PENDING_TA              0 / 8
+2026-09-23 22:55:43 [MetadataManager]   UPDATE_NEEDED_HS        0 / 8
+2026-09-23 22:55:43 [MetadataManager]   UNAVAILABLE             0 / 8
+2026-09-23 22:55:43 [MetadataManager]   NEEDS_BACKFILL          0 / 8
+2026-09-23 22:55:43 [MetadataManager]   NEEDS_KERNEL            2 / 8
+2026-09-23 22:55:43 [MetadataManager]   INACTIVE_PENDING_TA      0 / 8
+2026-09-23 22:55:43 [MetadataManager]   INACTIVE_STALE_TA       0 / 8
+2026-09-23 22:55:43 [MetadataManager]   INACTIVE                3 / 8
+2026-09-23 22:55:43 [MetadataManager]   UNTRACKED               0 / 8
+2026-09-23 23:25:04 [py4j.clientserver] Closing down clientserver connection
